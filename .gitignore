@@ -1,11 +1,13 @@
 # Never in this tree: it is intended to be published.
-# Question text is eval gold — publishing it burns it as future eval material,
-# and ADR-0046 decision 12 keeps it out of any tree that could become a corpus.
+# Question text is a working instrument — publishing it burns it as future eval
+# material, and it must stay out of any tree that could become a corpus.
 questions*.json
 **/questions-*.json
-# No corpus source, no stores, no per-answer transcripts.
+# No corpus source, no stores, no per-answer transcripts, no judge prose.
 *.db
 artifacts/
 answers/
+scores/
+runs/
 .venv/
 __pycache__/
