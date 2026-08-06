@@ -89,37 +89,55 @@ def judge_label(model):
             return f"judge-{family}"
     return "judge-other"
 
-# Harness run directory -> (run id, corpus, question set, headline?, note)
+# Harness run directory -> (run id, corpus, condition, question set, headline?, note)
+#
+# `condition` is `pristine` or `renamed`. The renamed corpora are mechanical
+# identifier substitutions of the pristine ones: same files, same line counts,
+# same structure, novel names. Crossing corpus with condition on the order-1
+# question set, and corpus with question set on the pristine condition, is the
+# identification design.
 RUNSPEC = {
-    "carddemo-full30": ("carddemo-order1", "carddemo", "order1", True, "headline"),
-    "carddemo-altitude": ("carddemo-altitude", "carddemo", "altitude", True, "headline"),
-    "cmsipf-baseline": ("cmsipf-order1", "cms-ipf", "order1", True, "headline"),
+    "carddemo-full30": ("carddemo-order1", "carddemo", "pristine", "order1", True, "grid arm: 8 cells"),
+    "carddemo-altitude": ("carddemo-altitude", "carddemo", "pristine", "altitude", True, "grid arm: 8 cells"),
+    "cmsipf-baseline": ("cmsipf-order1", "cms-ipf", "pristine", "order1", True, "grid arm: 8 cells"),
+    "cmsipf-altitude-control": (
+        "cmsipf-altitude", "cms-ipf", "pristine", "altitude", True,
+        "identification arm: completes corpus x question genre on the blind control; 2 cells",
+    ),
+    "carddemo-renamed": (
+        "carddemo-order1-renamed", "carddemo", "renamed", "order1", True,
+        "rename arm: 189 identifiers mechanically replaced; 2 cells",
+    ),
+    "cmsipf-renamed": (
+        "cmsipf-order1-renamed", "cms-ipf", "renamed", "order1", True,
+        "rename arm: 56 identifiers mechanically replaced; 2 cells",
+    ),
     "stack-altitude": (
-        "replicate-1", "carddemo", "altitude", False,
+        "replicate-1", "carddemo", "pristine", "altitude", False,
         "test-retest pair; first run; 4 cells; no control cell",
     ),
     "stack-altitude-rep": (
-        "replicate-2", "carddemo", "altitude", False,
+        "replicate-2", "carddemo", "pristine", "altitude", False,
         "test-retest pair; second run; 4 cells; no control cell",
     ),
     "stack-order1": (
-        "carddemo-order1-rep", "carddemo", "order1", False,
+        "carddemo-order1-rep", "carddemo", "pristine", "order1", False,
         "partial repeat of carddemo-order1; 4 cells; no control cell",
     ),
     "stack-order1-oldskill": (
-        "guidance-variant", "carddemo", "order1", False,
+        "guidance-variant", "carddemo", "pristine", "order1", False,
         "guidance-text variant; 2 cells; no control cell",
     ),
     "haiku-tier": (
-        "smaller-sut", "carddemo", "order1", False,
+        "smaller-sut", "carddemo", "pristine", "order1", False,
         "smaller answering model; 2 source-available cells; no control cell",
     ),
     "carddemo-weekly": (
-        "legacy-mixed", "carddemo", "mixed-legacy", False,
+        "legacy-mixed", "carddemo", "pristine", "mixed-legacy", False,
         "excluded from headline: n=2 per cell; third question set",
     ),
     "carddemo-smoke": (
-        "smoke", "carddemo", "altitude", False,
+        "smoke", "carddemo", "pristine", "altitude", False,
         "excluded from headline: shakedown run; n=1 per cell",
     ),
 }
@@ -132,7 +150,7 @@ UNSCORED = {
     "closure2-nolateral": ("closure-task-d", "carddemo", "closure", "collected but never judged: deterministic key"),
     "closure3-nosrc": ("closure-task-e", "carddemo", "closure", "collected but never judged: deterministic key"),
     "closure3-nosrc-nolateral": ("closure-task-f", "carddemo", "closure", "collected but never judged: deterministic key"),
-    "cmsipf-altitude": ("cmsipf-altitude", "cms-ipf", "altitude", "NEVER RUN: no artifacts and no scores; this is the cell that would cross corpus with question genre"),
+    "cmsipf-altitude": ("cmsipf-altitude-aborted", "cms-ipf", "altitude", "aborted launch; superseded and collected as the identification arm"),
 }
 
 
@@ -163,16 +181,18 @@ def load():
             coord = meta["coordinate"]
             spec = RUNSPEC.get(run_dir)
             if spec:
-                run_id, corpus, qset, headline, note = spec
+                run_id, corpus, condition, qset, headline, note = spec
             elif run_dir in UNSCORED:
                 run_id, corpus, qset, note = UNSCORED[run_dir]
-                headline = False
+                condition, headline = "pristine", False
             else:
-                run_id, corpus, qset, headline, note = run_dir, coord["corpus"], "?", False, "unclassified"
+                run_id, corpus, condition, qset, headline, note = (
+                    run_dir, coord["corpus"], "pristine", "?", False, "unclassified")
             if not names and run_dir not in UNSCORED:
                 note = "excluded from headline: collected but never judged"
             runs.setdefault(run_id, dict(
-                run_id=run_id, corpus=corpus, question_set=qset, headline=headline, note=note,
+                run_id=run_id, corpus=corpus, condition=condition, question_set=qset,
+                headline=headline, note=note,
                 n_cells=len(meta.get("cells", [])), n_score_files=0,
                 snapshot_files=meta.get("snapshot", {}).get("file_count"),
                 question_set_sha=coord["question_set_sha"],
@@ -317,14 +337,14 @@ def main():
 
     def rmeta(run_id):
         r = runs[run_id]
-        return [r["corpus"], r["question_set"], run_id]
+        return [r["corpus"], r["condition"], r["question_set"], run_id]
 
     # ---- run inventory ------------------------------------------------
     write(
         "run_inventory.csv",
-        ["run_id", "corpus", "question_set", "question_set_sha", "sut_tier", "n_cells",
+        ["run_id", "corpus", "condition", "question_set", "question_set_sha", "sut_tier", "n_cells",
          "n_score_files", "n_judges", "snapshot_files", "in_headline", "note"],
-        [[r["run_id"], r["corpus"], r["question_set"], r["question_set_sha"], r["sut_tier"],
+        [[r["run_id"], r["corpus"], r["condition"], r["question_set"], r["question_set_sha"], r["sut_tier"],
           r["n_cells"], r["n_score_files"], r["n_judges"], r["snapshot_files"],
           int(r["headline"]), r["note"]]
          for r in sorted(runs.values(), key=lambda r: (not r["headline"], r["run_id"]))],
@@ -346,7 +366,7 @@ def main():
                     len(js) - len(valid),
                 ])
     write("cell_judge_dimension.csv",
-          ["corpus", "question_set", "run_id", "cell", "judge", "dimension", "dimension_max",
+          ["corpus", "condition", "question_set", "run_id", "cell", "judge", "dimension", "dimension_max",
            "n", "mean", "sd", "pct_of_max", "excluded_judgements"], rows)
 
     # ---- per (run, cell, dimension), three means ----------------------
@@ -364,7 +384,7 @@ def main():
                 round(q / mx * 100, 1) if q is not None else "",
             ])
     write("cell_dimension.csv",
-          ["corpus", "question_set", "run_id", "cell", "dimension", "dimension_max",
+          ["corpus", "condition", "question_set", "run_id", "cell", "dimension", "dimension_max",
            "n_questions", "n_judgements", "mean_question_balanced", "mean_pooled",
            "mean_judge_balanced", "sd_judgements", "pct_of_max_question_balanced"], rows)
 
@@ -381,7 +401,7 @@ def main():
             len({j["qid"] for j in js if j["valid"]}),
         ])
     write("exclusions.csv",
-          ["corpus", "question_set", "run_id", "cell", "score_files", "score_files_unjudged",
+          ["corpus", "condition", "question_set", "run_id", "cell", "score_files", "score_files_unjudged",
            "judgements_expected", "judgements_valid", "judgements_excluded",
            "excluded_judge_claude", "excluded_judge_gpt", "questions_with_a_valid_judgement"], rows)
 
@@ -394,7 +414,7 @@ def main():
             for label in ("Strong", "Good", "Mixed", "Poor", "Pending SME/Docs"):
                 rows.append(rmeta(run_id) + [cell, judge, label, c.get(label, 0), len(js)])
     write("diagnostic_labels.csv",
-          ["corpus", "question_set", "run_id", "cell", "judge", "label", "count", "n_valid"], rows)
+          ["corpus", "condition", "question_set", "run_id", "cell", "judge", "label", "count", "n_valid"], rows)
 
     # ---- grounding ----------------------------------------------------
     rows = []
@@ -407,7 +427,7 @@ def main():
             share("supported"), share("partially"), share("unsupported"), share("unverifiable"),
         ])
     write("grounding.csv",
-          ["corpus", "question_set", "run_id", "cell", "n_answers", "mean_claims_per_answer",
+          ["corpus", "condition", "question_set", "run_id", "cell", "n_answers", "mean_claims_per_answer",
            "total_claims", "share_supported", "share_partially_supported",
            "share_unsupported", "share_unable_to_verify"], rows)
 
@@ -427,7 +447,7 @@ def main():
                 round((raw - floor) / (TOTAL_MAX - floor) * 100, 1),
             ])
     write("floor_adjusted.csv",
-          ["corpus", "question_set", "run_id", "cell", "n_questions", "mean_total_raw",
+          ["corpus", "condition", "question_set", "run_id", "cell", "n_questions", "mean_total_raw",
            "control_floor", "above_floor", "pct_of_usable_range"], rows)
 
     # ---- floor-adjusted, per judge ------------------------------------
@@ -446,7 +466,7 @@ def main():
                     round((raw - floor) / (TOTAL_MAX - floor) * 100, 1),
                 ])
     write("floor_adjusted_by_judge.csv",
-          ["corpus", "question_set", "run_id", "cell", "judge", "n_questions", "mean_total_raw",
+          ["corpus", "condition", "question_set", "run_id", "cell", "judge", "n_questions", "mean_total_raw",
            "control_floor", "above_floor", "pct_of_usable_range"], rows)
 
     # ---- test-retest --------------------------------------------------
@@ -503,7 +523,7 @@ def main():
                 round(stats.fmean([abs(x) for x in d]) / mx * 100, 1),
             ])
     write("judge_agreement.csv",
-          ["corpus", "question_set", "run_id", "cell", "dimension", "dimension_max", "n_paired",
+          ["corpus", "condition", "question_set", "run_id", "cell", "dimension", "dimension_max", "n_paired",
            "mean_gpt_minus_claude", "mean_absolute_difference", "sd_difference",
            "mean_abs_difference_pct_of_max"], rows)
 
@@ -533,10 +553,103 @@ def main():
                 r3(acc), hi, nv, round(hi / nv * 100, 1) if nv else "",
             ])
     write("accuracy_vs_claim_volume.csv",
-          ["corpus", "question_set", "run_id", "cell", "n_answers", "mean_claims_per_answer",
+          ["corpus", "condition", "question_set", "run_id", "cell", "n_answers", "mean_claims_per_answer",
            "answers_with_le_3_claims", "pct_answers_with_le_3_claims",
            "mean_accuracy_question_balanced", "judgements_accuracy_ge_20",
            "n_valid_judgements", "pct_judgements_accuracy_ge_20"], rows)
+
+    # ---- identification: corpus x question genre, pristine, blind control
+    # The 2x2 that makes the corpus effect identifiable instead of inferred.
+    # Reported under both mean constructions because they differ by ~0.1 here
+    # and the conclusion must not depend on the choice.
+    rows = []
+    genre_cell = {}
+    for corpus in ("carddemo", "cms-ipf"):
+        for genre in ("order1", "altitude"):
+            hit = [r for r in runs.values() if r["corpus"] == corpus
+                   and r["condition"] == "pristine" and r["question_set"] == genre]
+            if not hit:
+                continue
+            js = by_cell[(hit[0]["run_id"], CONTROL)]
+            q, nq = qbal(js, "total")
+            pl, npj = pooled(js, "total")
+            aq, _ = qbal(js, "accuracy")
+            genre_cell[(corpus, genre)] = (q, pl, aq)
+            rows.append([corpus, genre, hit[0]["run_id"], nq, npj, r3(q), r3(pl), r3(aq)])
+    for corpus in ("carddemo", "cms-ipf"):
+        a, b = genre_cell.get((corpus, "order1")), genre_cell.get((corpus, "altitude"))
+        if a and b:
+            rows.append([corpus, "SWING order1-altitude", "", "", "",
+                         r3(a[0] - b[0]), r3(a[1] - b[1]), r3(a[2] - b[2])])
+    ca, cb = genre_cell.get(("carddemo", "order1")), genre_cell.get(("carddemo", "altitude"))
+    ia, ib = genre_cell.get(("cms-ipf", "order1")), genre_cell.get(("cms-ipf", "altitude"))
+    if ca and cb and ia and ib:
+        rows.append(["INTERACTION", "carddemo swing minus cms-ipf swing", "", "", "",
+                     r3((ca[0] - cb[0]) - (ia[0] - ib[0])),
+                     r3((ca[1] - cb[1]) - (ia[1] - ib[1])),
+                     r3((ca[2] - cb[2]) - (ia[2] - ib[2]))])
+    write("identification.csv",
+          ["corpus", "question_genre", "run_id", "n_questions", "n_judgements",
+           "blind_total_question_balanced", "blind_total_pooled",
+           "blind_accuracy_question_balanced"], rows)
+
+    # ---- rename effect: corpus x condition, order-1, both cells ---------
+    rows = []
+    eff = {}
+    for cell in (CONTROL, "notools:src"):
+        for corpus in ("carddemo", "cms-ipf"):
+            for cond in ("pristine", "renamed"):
+                hit = [r for r in runs.values() if r["corpus"] == corpus
+                       and r["condition"] == cond and r["question_set"] == "order1"
+                       and r["headline"]]
+                if not hit:
+                    continue
+                js = by_cell.get((hit[0]["run_id"], cell), [])
+                if not js:
+                    continue
+                q, nq = qbal(js, "total")
+                pl, npj = pooled(js, "total")
+                aq, _ = qbal(js, "accuracy")
+                eff[(cell, corpus, cond)] = (q, pl, aq)
+                rows.append([cell, corpus, cond, hit[0]["run_id"], nq, npj,
+                             r3(q), r3(pl), r3(aq)])
+        for corpus in ("carddemo", "cms-ipf"):
+            a, b = eff.get((cell, corpus, "pristine")), eff.get((cell, corpus, "renamed"))
+            if a and b:
+                rows.append([cell, corpus, "RENAME EFFECT renamed-pristine", "", "", "",
+                             r3(b[0] - a[0]), r3(b[1] - a[1]), r3(b[2] - a[2])])
+        a = eff.get((cell, "carddemo", "pristine")); b = eff.get((cell, "carddemo", "renamed"))
+        c = eff.get((cell, "cms-ipf", "pristine")); d = eff.get((cell, "cms-ipf", "renamed"))
+        if a and b and c and d:
+            rows.append([cell, "DIFFERENTIAL", "carddemo effect minus cms-ipf effect", "", "", "",
+                         r3((b[0] - a[0]) - (d[0] - c[0])),
+                         r3((b[1] - a[1]) - (d[1] - c[1])),
+                         r3((b[2] - a[2]) - (d[2] - c[2]))])
+            rows.append([cell, "CORPUS GAP", "carddemo minus cms-ipf, pristine", "", "", "",
+                         r3(a[0] - c[0]), r3(a[1] - c[1]), r3(a[2] - c[2])])
+            rows.append([cell, "CORPUS GAP", "carddemo minus cms-ipf, renamed", "", "", "",
+                         r3(b[0] - d[0]), r3(b[1] - d[1]), r3(b[2] - d[2])])
+    # The conservative contrast: blind minus sighted within each corpus, which
+    # uses the source-available cell as a difficulty control. Reported because
+    # it does NOT close to inside the noise floor and the raw gap does.
+    for corpus in ("carddemo", "cms-ipf"):
+        for cond in ("pristine", "renamed"):
+            a = eff.get((CONTROL, corpus, cond)); b = eff.get(("notools:src", corpus, cond))
+            if a and b:
+                rows.append(["BLIND MINUS SIGHTED", corpus, cond, "", "", "",
+                             r3(a[0] - b[0]), r3(a[1] - b[1]), r3(a[2] - b[2])])
+    for cond in ("pristine", "renamed"):
+        ca = eff.get((CONTROL, "carddemo", cond)); cs = eff.get(("notools:src", "carddemo", cond))
+        ia = eff.get((CONTROL, "cms-ipf", cond)); iss = eff.get(("notools:src", "cms-ipf", cond))
+        if ca and cs and ia and iss:
+            rows.append(["BLIND MINUS SIGHTED", "CORPUS DIFFERENCE", cond, "", "", "",
+                         r3((ca[0] - cs[0]) - (ia[0] - iss[0])),
+                         r3((ca[1] - cs[1]) - (ia[1] - iss[1])),
+                         r3((ca[2] - cs[2]) - (ia[2] - iss[2]))])
+
+    write("rename_effect.csv",
+          ["cell", "corpus", "condition", "run_id", "n_questions", "n_judgements",
+           "total_question_balanced", "total_pooled", "accuracy_question_balanced"], rows)
 
     # ---- control cell stratified by question category and difficulty --
     # The identification check. The cross-corpus gap in the control cell is
@@ -562,7 +675,7 @@ def main():
                     CONTROL, axis, lab, nq, r3(m), r3(a),
                 ])
     write("control_by_question_stratum.csv",
-          ["corpus", "question_set", "run_id", "cell", "stratum_axis", "stratum",
+          ["corpus", "condition", "question_set", "run_id", "cell", "stratum_axis", "stratum",
            "n_questions", "mean_total_question_balanced",
            "mean_accuracy_question_balanced"], rows)
 
@@ -574,10 +687,10 @@ def main():
         difs = Counter(v["difficulty"] for v in qs.values())
         for axis, c in (("category", cats), ("difficulty", difs)):
             for lab, n in sorted(c.items()):
-                rows.append([runs[run_id]["corpus"], runs[run_id]["question_set"], run_id,
-                             len(qs), axis, lab, n])
+                rows.append([runs[run_id]["corpus"], runs[run_id]["condition"],
+                             runs[run_id]["question_set"], run_id, len(qs), axis, lab, n])
     write("question_set_composition.csv",
-          ["corpus", "question_set", "run_id", "n_questions", "axis", "label", "count"], rows)
+          ["corpus", "condition", "question_set", "run_id", "n_questions", "axis", "label", "count"], rows)
 
     print("\nscore files:", len(files), " judgements:", len(judgements),
           " valid:", sum(1 for j in judgements if j["valid"]),

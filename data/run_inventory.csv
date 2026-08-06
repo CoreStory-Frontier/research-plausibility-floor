@@ -1,17 +1,20 @@
-run_id,corpus,question_set,question_set_sha,sut_tier,n_cells,n_score_files,n_judges,snapshot_files,in_headline,note
-carddemo-altitude,carddemo,altitude,cc6f1e85955f8b3f,mid,8,240,2,313,1,headline
-carddemo-order1,carddemo,order1,e27baa78c75a0cb5,mid,8,240,2,313,1,headline
-cmsipf-order1,cms-ipf,order1,267da607440c03c1,mid,8,240,2,42,1,headline
-carddemo-order1-rep,carddemo,order1,e27baa78c75a0cb5,mid,4,120,2,313,0,partial repeat of carddemo-order1; 4 cells; no control cell
-closure-task,carddemo,closure,3456bccac4404bf2,mid,2,0,2,313,0,collected but never judged: graded by a deterministic key rather than the rubric
-closure-task-b,carddemo,closure,8e4cc3a997619c04,mid,1,0,2,313,0,collected but never judged: deterministic key
-closure-task-c,carddemo,closure,8e4cc3a997619c04,mid,2,0,2,313,0,collected but never judged: deterministic key
-closure-task-d,carddemo,closure,8e4cc3a997619c04,mid,1,0,2,313,0,collected but never judged: deterministic key
-closure-task-e,carddemo,closure,8e4cc3a997619c04,mid,1,0,2,313,0,collected but never judged: deterministic key
-closure-task-f,carddemo,closure,8e4cc3a997619c04,mid,1,0,2,313,0,collected but never judged: deterministic key
-guidance-variant,carddemo,order1,e27baa78c75a0cb5,mid,2,60,2,313,0,guidance-text variant; 2 cells; no control cell
-legacy-mixed,carddemo,mixed-legacy,de4f2fb8b64afad3,mid,6,12,2,313,0,excluded from headline: n=2 per cell; third question set
-replicate-1,carddemo,altitude,cc6f1e85955f8b3f,mid,4,120,2,313,0,test-retest pair; first run; 4 cells; no control cell
-replicate-2,carddemo,altitude,cc6f1e85955f8b3f,mid,4,120,2,313,0,test-retest pair; second run; 4 cells; no control cell
-smaller-sut,carddemo,order1,e27baa78c75a0cb5,small,2,60,2,313,0,smaller answering model; 2 source-available cells; no control cell
-smoke,carddemo,altitude,01479a775e917891,mid,2,2,2,313,0,excluded from headline: shakedown run; n=1 per cell
+run_id,corpus,condition,question_set,question_set_sha,sut_tier,n_cells,n_score_files,n_judges,snapshot_files,in_headline,note
+carddemo-altitude,carddemo,pristine,altitude,cc6f1e85955f8b3f,mid,8,240,2,313,1,grid arm: 8 cells
+carddemo-order1,carddemo,pristine,order1,e27baa78c75a0cb5,mid,8,240,2,313,1,grid arm: 8 cells
+carddemo-order1-renamed,carddemo,renamed,order1,26d378661f3e1640,mid,2,60,2,313,1,rename arm: 189 identifiers mechanically replaced; 2 cells
+cmsipf-altitude,cms-ipf,pristine,altitude,4c3ec21368990c2e,mid,2,60,2,42,1,identification arm: completes corpus x question genre on the blind control; 2 cells
+cmsipf-order1,cms-ipf,pristine,order1,267da607440c03c1,mid,8,240,2,42,1,grid arm: 8 cells
+cmsipf-order1-renamed,cms-ipf,renamed,order1,e1c2ee9a829c5add,mid,2,60,2,42,1,rename arm: 56 identifiers mechanically replaced; 2 cells
+carddemo-order1-rep,carddemo,pristine,order1,e27baa78c75a0cb5,mid,4,120,2,313,0,partial repeat of carddemo-order1; 4 cells; no control cell
+closure-task,carddemo,pristine,closure,3456bccac4404bf2,mid,2,0,2,313,0,collected but never judged: graded by a deterministic key rather than the rubric
+closure-task-b,carddemo,pristine,closure,8e4cc3a997619c04,mid,1,0,2,313,0,collected but never judged: deterministic key
+closure-task-c,carddemo,pristine,closure,8e4cc3a997619c04,mid,2,0,2,313,0,collected but never judged: deterministic key
+closure-task-d,carddemo,pristine,closure,8e4cc3a997619c04,mid,1,0,2,313,0,collected but never judged: deterministic key
+closure-task-e,carddemo,pristine,closure,8e4cc3a997619c04,mid,1,0,2,313,0,collected but never judged: deterministic key
+closure-task-f,carddemo,pristine,closure,8e4cc3a997619c04,mid,1,0,2,313,0,collected but never judged: deterministic key
+guidance-variant,carddemo,pristine,order1,e27baa78c75a0cb5,mid,2,60,2,313,0,guidance-text variant; 2 cells; no control cell
+legacy-mixed,carddemo,pristine,mixed-legacy,de4f2fb8b64afad3,mid,6,12,2,313,0,excluded from headline: n=2 per cell; third question set
+replicate-1,carddemo,pristine,altitude,cc6f1e85955f8b3f,mid,4,120,2,313,0,test-retest pair; first run; 4 cells; no control cell
+replicate-2,carddemo,pristine,altitude,cc6f1e85955f8b3f,mid,4,120,2,313,0,test-retest pair; second run; 4 cells; no control cell
+smaller-sut,carddemo,pristine,order1,e27baa78c75a0cb5,small,2,60,2,313,0,smaller answering model; 2 source-available cells; no control cell
+smoke,carddemo,pristine,altitude,01479a775e917891,mid,2,2,2,313,0,excluded from headline: shakedown run; n=1 per cell

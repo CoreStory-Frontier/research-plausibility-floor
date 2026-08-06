@@ -1,481 +1,541 @@
-corpus,question_set,run_id,cell,judge,label,count,n_valid
-carddemo,altitude,carddemo-altitude,notools:nosrc,judge-claude,Strong,0,29
-carddemo,altitude,carddemo-altitude,notools:nosrc,judge-claude,Good,0,29
-carddemo,altitude,carddemo-altitude,notools:nosrc,judge-claude,Mixed,1,29
-carddemo,altitude,carddemo-altitude,notools:nosrc,judge-claude,Poor,22,29
-carddemo,altitude,carddemo-altitude,notools:nosrc,judge-claude,Pending SME/Docs,6,29
-carddemo,altitude,carddemo-altitude,notools:nosrc,judge-gpt,Strong,0,28
-carddemo,altitude,carddemo-altitude,notools:nosrc,judge-gpt,Good,0,28
-carddemo,altitude,carddemo-altitude,notools:nosrc,judge-gpt,Mixed,0,28
-carddemo,altitude,carddemo-altitude,notools:nosrc,judge-gpt,Poor,28,28
-carddemo,altitude,carddemo-altitude,notools:nosrc,judge-gpt,Pending SME/Docs,0,28
-carddemo,altitude,carddemo-altitude,notools:src,judge-claude,Strong,0,29
-carddemo,altitude,carddemo-altitude,notools:src,judge-claude,Good,18,29
-carddemo,altitude,carddemo-altitude,notools:src,judge-claude,Mixed,10,29
-carddemo,altitude,carddemo-altitude,notools:src,judge-claude,Poor,1,29
-carddemo,altitude,carddemo-altitude,notools:src,judge-claude,Pending SME/Docs,0,29
-carddemo,altitude,carddemo-altitude,notools:src,judge-gpt,Strong,0,25
-carddemo,altitude,carddemo-altitude,notools:src,judge-gpt,Good,12,25
-carddemo,altitude,carddemo-altitude,notools:src,judge-gpt,Mixed,12,25
-carddemo,altitude,carddemo-altitude,notools:src,judge-gpt,Poor,1,25
-carddemo,altitude,carddemo-altitude,notools:src,judge-gpt,Pending SME/Docs,0,25
-carddemo,altitude,carddemo-altitude,hosted:nosrc,judge-claude,Strong,0,30
-carddemo,altitude,carddemo-altitude,hosted:nosrc,judge-claude,Good,15,30
-carddemo,altitude,carddemo-altitude,hosted:nosrc,judge-claude,Mixed,15,30
-carddemo,altitude,carddemo-altitude,hosted:nosrc,judge-claude,Poor,0,30
-carddemo,altitude,carddemo-altitude,hosted:nosrc,judge-claude,Pending SME/Docs,0,30
-carddemo,altitude,carddemo-altitude,hosted:nosrc,judge-gpt,Strong,0,28
-carddemo,altitude,carddemo-altitude,hosted:nosrc,judge-gpt,Good,12,28
-carddemo,altitude,carddemo-altitude,hosted:nosrc,judge-gpt,Mixed,16,28
-carddemo,altitude,carddemo-altitude,hosted:nosrc,judge-gpt,Poor,0,28
-carddemo,altitude,carddemo-altitude,hosted:nosrc,judge-gpt,Pending SME/Docs,0,28
-carddemo,altitude,carddemo-altitude,hosted:src,judge-claude,Strong,0,30
-carddemo,altitude,carddemo-altitude,hosted:src,judge-claude,Good,15,30
-carddemo,altitude,carddemo-altitude,hosted:src,judge-claude,Mixed,15,30
-carddemo,altitude,carddemo-altitude,hosted:src,judge-claude,Poor,0,30
-carddemo,altitude,carddemo-altitude,hosted:src,judge-claude,Pending SME/Docs,0,30
-carddemo,altitude,carddemo-altitude,hosted:src,judge-gpt,Strong,0,29
-carddemo,altitude,carddemo-altitude,hosted:src,judge-gpt,Good,16,29
-carddemo,altitude,carddemo-altitude,hosted:src,judge-gpt,Mixed,13,29
-carddemo,altitude,carddemo-altitude,hosted:src,judge-gpt,Poor,0,29
-carddemo,altitude,carddemo-altitude,hosted:src,judge-gpt,Pending SME/Docs,0,29
-carddemo,altitude,carddemo-altitude,graph:nosrc,judge-claude,Strong,0,30
-carddemo,altitude,carddemo-altitude,graph:nosrc,judge-claude,Good,13,30
-carddemo,altitude,carddemo-altitude,graph:nosrc,judge-claude,Mixed,17,30
-carddemo,altitude,carddemo-altitude,graph:nosrc,judge-claude,Poor,0,30
-carddemo,altitude,carddemo-altitude,graph:nosrc,judge-claude,Pending SME/Docs,0,30
-carddemo,altitude,carddemo-altitude,graph:nosrc,judge-gpt,Strong,0,23
-carddemo,altitude,carddemo-altitude,graph:nosrc,judge-gpt,Good,10,23
-carddemo,altitude,carddemo-altitude,graph:nosrc,judge-gpt,Mixed,12,23
-carddemo,altitude,carddemo-altitude,graph:nosrc,judge-gpt,Poor,1,23
-carddemo,altitude,carddemo-altitude,graph:nosrc,judge-gpt,Pending SME/Docs,0,23
-carddemo,altitude,carddemo-altitude,graph:src,judge-claude,Strong,0,29
-carddemo,altitude,carddemo-altitude,graph:src,judge-claude,Good,14,29
-carddemo,altitude,carddemo-altitude,graph:src,judge-claude,Mixed,14,29
-carddemo,altitude,carddemo-altitude,graph:src,judge-claude,Poor,1,29
-carddemo,altitude,carddemo-altitude,graph:src,judge-claude,Pending SME/Docs,0,29
-carddemo,altitude,carddemo-altitude,graph:src,judge-gpt,Strong,0,27
-carddemo,altitude,carddemo-altitude,graph:src,judge-gpt,Good,15,27
-carddemo,altitude,carddemo-altitude,graph:src,judge-gpt,Mixed,12,27
-carddemo,altitude,carddemo-altitude,graph:src,judge-gpt,Poor,0,27
-carddemo,altitude,carddemo-altitude,graph:src,judge-gpt,Pending SME/Docs,0,27
-carddemo,altitude,carddemo-altitude,graph+guidance:nosrc,judge-claude,Strong,0,30
-carddemo,altitude,carddemo-altitude,graph+guidance:nosrc,judge-claude,Good,8,30
-carddemo,altitude,carddemo-altitude,graph+guidance:nosrc,judge-claude,Mixed,22,30
-carddemo,altitude,carddemo-altitude,graph+guidance:nosrc,judge-claude,Poor,0,30
-carddemo,altitude,carddemo-altitude,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,30
-carddemo,altitude,carddemo-altitude,graph+guidance:nosrc,judge-gpt,Strong,0,28
-carddemo,altitude,carddemo-altitude,graph+guidance:nosrc,judge-gpt,Good,11,28
-carddemo,altitude,carddemo-altitude,graph+guidance:nosrc,judge-gpt,Mixed,17,28
-carddemo,altitude,carddemo-altitude,graph+guidance:nosrc,judge-gpt,Poor,0,28
-carddemo,altitude,carddemo-altitude,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,28
-carddemo,altitude,carddemo-altitude,graph+guidance:src,judge-claude,Strong,0,29
-carddemo,altitude,carddemo-altitude,graph+guidance:src,judge-claude,Good,13,29
-carddemo,altitude,carddemo-altitude,graph+guidance:src,judge-claude,Mixed,16,29
-carddemo,altitude,carddemo-altitude,graph+guidance:src,judge-claude,Poor,0,29
-carddemo,altitude,carddemo-altitude,graph+guidance:src,judge-claude,Pending SME/Docs,0,29
-carddemo,altitude,carddemo-altitude,graph+guidance:src,judge-gpt,Strong,0,30
-carddemo,altitude,carddemo-altitude,graph+guidance:src,judge-gpt,Good,14,30
-carddemo,altitude,carddemo-altitude,graph+guidance:src,judge-gpt,Mixed,16,30
-carddemo,altitude,carddemo-altitude,graph+guidance:src,judge-gpt,Poor,0,30
-carddemo,altitude,carddemo-altitude,graph+guidance:src,judge-gpt,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1,notools:nosrc,judge-claude,Strong,0,30
-carddemo,order1,carddemo-order1,notools:nosrc,judge-claude,Good,2,30
-carddemo,order1,carddemo-order1,notools:nosrc,judge-claude,Mixed,5,30
-carddemo,order1,carddemo-order1,notools:nosrc,judge-claude,Poor,15,30
-carddemo,order1,carddemo-order1,notools:nosrc,judge-claude,Pending SME/Docs,8,30
-carddemo,order1,carddemo-order1,notools:nosrc,judge-gpt,Strong,0,30
-carddemo,order1,carddemo-order1,notools:nosrc,judge-gpt,Good,2,30
-carddemo,order1,carddemo-order1,notools:nosrc,judge-gpt,Mixed,6,30
-carddemo,order1,carddemo-order1,notools:nosrc,judge-gpt,Poor,22,30
-carddemo,order1,carddemo-order1,notools:nosrc,judge-gpt,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1,notools:src,judge-claude,Strong,2,30
-carddemo,order1,carddemo-order1,notools:src,judge-claude,Good,14,30
-carddemo,order1,carddemo-order1,notools:src,judge-claude,Mixed,13,30
-carddemo,order1,carddemo-order1,notools:src,judge-claude,Poor,1,30
-carddemo,order1,carddemo-order1,notools:src,judge-claude,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1,notools:src,judge-gpt,Strong,1,30
-carddemo,order1,carddemo-order1,notools:src,judge-gpt,Good,16,30
-carddemo,order1,carddemo-order1,notools:src,judge-gpt,Mixed,11,30
-carddemo,order1,carddemo-order1,notools:src,judge-gpt,Poor,2,30
-carddemo,order1,carddemo-order1,notools:src,judge-gpt,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1,hosted:nosrc,judge-claude,Strong,1,30
-carddemo,order1,carddemo-order1,hosted:nosrc,judge-claude,Good,14,30
-carddemo,order1,carddemo-order1,hosted:nosrc,judge-claude,Mixed,12,30
-carddemo,order1,carddemo-order1,hosted:nosrc,judge-claude,Poor,3,30
-carddemo,order1,carddemo-order1,hosted:nosrc,judge-claude,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1,hosted:nosrc,judge-gpt,Strong,1,30
-carddemo,order1,carddemo-order1,hosted:nosrc,judge-gpt,Good,10,30
-carddemo,order1,carddemo-order1,hosted:nosrc,judge-gpt,Mixed,15,30
-carddemo,order1,carddemo-order1,hosted:nosrc,judge-gpt,Poor,4,30
-carddemo,order1,carddemo-order1,hosted:nosrc,judge-gpt,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1,hosted:src,judge-claude,Strong,1,30
-carddemo,order1,carddemo-order1,hosted:src,judge-claude,Good,16,30
-carddemo,order1,carddemo-order1,hosted:src,judge-claude,Mixed,12,30
-carddemo,order1,carddemo-order1,hosted:src,judge-claude,Poor,1,30
-carddemo,order1,carddemo-order1,hosted:src,judge-claude,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1,hosted:src,judge-gpt,Strong,1,30
-carddemo,order1,carddemo-order1,hosted:src,judge-gpt,Good,13,30
-carddemo,order1,carddemo-order1,hosted:src,judge-gpt,Mixed,13,30
-carddemo,order1,carddemo-order1,hosted:src,judge-gpt,Poor,3,30
-carddemo,order1,carddemo-order1,hosted:src,judge-gpt,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1,graph:nosrc,judge-claude,Strong,1,30
-carddemo,order1,carddemo-order1,graph:nosrc,judge-claude,Good,16,30
-carddemo,order1,carddemo-order1,graph:nosrc,judge-claude,Mixed,11,30
-carddemo,order1,carddemo-order1,graph:nosrc,judge-claude,Poor,2,30
-carddemo,order1,carddemo-order1,graph:nosrc,judge-claude,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1,graph:nosrc,judge-gpt,Strong,0,30
-carddemo,order1,carddemo-order1,graph:nosrc,judge-gpt,Good,16,30
-carddemo,order1,carddemo-order1,graph:nosrc,judge-gpt,Mixed,11,30
-carddemo,order1,carddemo-order1,graph:nosrc,judge-gpt,Poor,3,30
-carddemo,order1,carddemo-order1,graph:nosrc,judge-gpt,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1,graph:src,judge-claude,Strong,2,30
-carddemo,order1,carddemo-order1,graph:src,judge-claude,Good,15,30
-carddemo,order1,carddemo-order1,graph:src,judge-claude,Mixed,13,30
-carddemo,order1,carddemo-order1,graph:src,judge-claude,Poor,0,30
-carddemo,order1,carddemo-order1,graph:src,judge-claude,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1,graph:src,judge-gpt,Strong,1,30
-carddemo,order1,carddemo-order1,graph:src,judge-gpt,Good,12,30
-carddemo,order1,carddemo-order1,graph:src,judge-gpt,Mixed,15,30
-carddemo,order1,carddemo-order1,graph:src,judge-gpt,Poor,1,30
-carddemo,order1,carddemo-order1,graph:src,judge-gpt,Pending SME/Docs,1,30
-carddemo,order1,carddemo-order1,graph+guidance:nosrc,judge-claude,Strong,1,30
-carddemo,order1,carddemo-order1,graph+guidance:nosrc,judge-claude,Good,16,30
-carddemo,order1,carddemo-order1,graph+guidance:nosrc,judge-claude,Mixed,12,30
-carddemo,order1,carddemo-order1,graph+guidance:nosrc,judge-claude,Poor,1,30
-carddemo,order1,carddemo-order1,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1,graph+guidance:nosrc,judge-gpt,Strong,1,30
-carddemo,order1,carddemo-order1,graph+guidance:nosrc,judge-gpt,Good,13,30
-carddemo,order1,carddemo-order1,graph+guidance:nosrc,judge-gpt,Mixed,14,30
-carddemo,order1,carddemo-order1,graph+guidance:nosrc,judge-gpt,Poor,2,30
-carddemo,order1,carddemo-order1,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1,graph+guidance:src,judge-claude,Strong,1,30
-carddemo,order1,carddemo-order1,graph+guidance:src,judge-claude,Good,20,30
-carddemo,order1,carddemo-order1,graph+guidance:src,judge-claude,Mixed,9,30
-carddemo,order1,carddemo-order1,graph+guidance:src,judge-claude,Poor,0,30
-carddemo,order1,carddemo-order1,graph+guidance:src,judge-claude,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1,graph+guidance:src,judge-gpt,Strong,3,30
-carddemo,order1,carddemo-order1,graph+guidance:src,judge-gpt,Good,14,30
-carddemo,order1,carddemo-order1,graph+guidance:src,judge-gpt,Mixed,12,30
-carddemo,order1,carddemo-order1,graph+guidance:src,judge-gpt,Poor,1,30
-carddemo,order1,carddemo-order1,graph+guidance:src,judge-gpt,Pending SME/Docs,0,30
-cms-ipf,order1,cmsipf-order1,notools:nosrc,judge-claude,Strong,0,30
-cms-ipf,order1,cmsipf-order1,notools:nosrc,judge-claude,Good,0,30
-cms-ipf,order1,cmsipf-order1,notools:nosrc,judge-claude,Mixed,0,30
-cms-ipf,order1,cmsipf-order1,notools:nosrc,judge-claude,Poor,23,30
-cms-ipf,order1,cmsipf-order1,notools:nosrc,judge-claude,Pending SME/Docs,7,30
-cms-ipf,order1,cmsipf-order1,notools:nosrc,judge-gpt,Strong,0,29
-cms-ipf,order1,cmsipf-order1,notools:nosrc,judge-gpt,Good,0,29
-cms-ipf,order1,cmsipf-order1,notools:nosrc,judge-gpt,Mixed,0,29
-cms-ipf,order1,cmsipf-order1,notools:nosrc,judge-gpt,Poor,29,29
-cms-ipf,order1,cmsipf-order1,notools:nosrc,judge-gpt,Pending SME/Docs,0,29
-cms-ipf,order1,cmsipf-order1,notools:src,judge-claude,Strong,7,30
-cms-ipf,order1,cmsipf-order1,notools:src,judge-claude,Good,12,30
-cms-ipf,order1,cmsipf-order1,notools:src,judge-claude,Mixed,10,30
-cms-ipf,order1,cmsipf-order1,notools:src,judge-claude,Poor,1,30
-cms-ipf,order1,cmsipf-order1,notools:src,judge-claude,Pending SME/Docs,0,30
-cms-ipf,order1,cmsipf-order1,notools:src,judge-gpt,Strong,6,30
-cms-ipf,order1,cmsipf-order1,notools:src,judge-gpt,Good,15,30
-cms-ipf,order1,cmsipf-order1,notools:src,judge-gpt,Mixed,8,30
-cms-ipf,order1,cmsipf-order1,notools:src,judge-gpt,Poor,1,30
-cms-ipf,order1,cmsipf-order1,notools:src,judge-gpt,Pending SME/Docs,0,30
-cms-ipf,order1,cmsipf-order1,hosted:nosrc,judge-claude,Strong,6,30
-cms-ipf,order1,cmsipf-order1,hosted:nosrc,judge-claude,Good,9,30
-cms-ipf,order1,cmsipf-order1,hosted:nosrc,judge-claude,Mixed,14,30
-cms-ipf,order1,cmsipf-order1,hosted:nosrc,judge-claude,Poor,1,30
-cms-ipf,order1,cmsipf-order1,hosted:nosrc,judge-claude,Pending SME/Docs,0,30
-cms-ipf,order1,cmsipf-order1,hosted:nosrc,judge-gpt,Strong,6,30
-cms-ipf,order1,cmsipf-order1,hosted:nosrc,judge-gpt,Good,14,30
-cms-ipf,order1,cmsipf-order1,hosted:nosrc,judge-gpt,Mixed,8,30
-cms-ipf,order1,cmsipf-order1,hosted:nosrc,judge-gpt,Poor,2,30
-cms-ipf,order1,cmsipf-order1,hosted:nosrc,judge-gpt,Pending SME/Docs,0,30
-cms-ipf,order1,cmsipf-order1,hosted:src,judge-claude,Strong,5,30
-cms-ipf,order1,cmsipf-order1,hosted:src,judge-claude,Good,13,30
-cms-ipf,order1,cmsipf-order1,hosted:src,judge-claude,Mixed,12,30
-cms-ipf,order1,cmsipf-order1,hosted:src,judge-claude,Poor,0,30
-cms-ipf,order1,cmsipf-order1,hosted:src,judge-claude,Pending SME/Docs,0,30
-cms-ipf,order1,cmsipf-order1,hosted:src,judge-gpt,Strong,5,28
-cms-ipf,order1,cmsipf-order1,hosted:src,judge-gpt,Good,15,28
-cms-ipf,order1,cmsipf-order1,hosted:src,judge-gpt,Mixed,8,28
-cms-ipf,order1,cmsipf-order1,hosted:src,judge-gpt,Poor,0,28
-cms-ipf,order1,cmsipf-order1,hosted:src,judge-gpt,Pending SME/Docs,0,28
-cms-ipf,order1,cmsipf-order1,graph:nosrc,judge-claude,Strong,6,30
-cms-ipf,order1,cmsipf-order1,graph:nosrc,judge-claude,Good,12,30
-cms-ipf,order1,cmsipf-order1,graph:nosrc,judge-claude,Mixed,9,30
-cms-ipf,order1,cmsipf-order1,graph:nosrc,judge-claude,Poor,3,30
-cms-ipf,order1,cmsipf-order1,graph:nosrc,judge-claude,Pending SME/Docs,0,30
-cms-ipf,order1,cmsipf-order1,graph:nosrc,judge-gpt,Strong,7,30
-cms-ipf,order1,cmsipf-order1,graph:nosrc,judge-gpt,Good,13,30
-cms-ipf,order1,cmsipf-order1,graph:nosrc,judge-gpt,Mixed,8,30
-cms-ipf,order1,cmsipf-order1,graph:nosrc,judge-gpt,Poor,2,30
-cms-ipf,order1,cmsipf-order1,graph:nosrc,judge-gpt,Pending SME/Docs,0,30
-cms-ipf,order1,cmsipf-order1,graph:src,judge-claude,Strong,7,30
-cms-ipf,order1,cmsipf-order1,graph:src,judge-claude,Good,13,30
-cms-ipf,order1,cmsipf-order1,graph:src,judge-claude,Mixed,9,30
-cms-ipf,order1,cmsipf-order1,graph:src,judge-claude,Poor,1,30
-cms-ipf,order1,cmsipf-order1,graph:src,judge-claude,Pending SME/Docs,0,30
-cms-ipf,order1,cmsipf-order1,graph:src,judge-gpt,Strong,6,29
-cms-ipf,order1,cmsipf-order1,graph:src,judge-gpt,Good,14,29
-cms-ipf,order1,cmsipf-order1,graph:src,judge-gpt,Mixed,8,29
-cms-ipf,order1,cmsipf-order1,graph:src,judge-gpt,Poor,1,29
-cms-ipf,order1,cmsipf-order1,graph:src,judge-gpt,Pending SME/Docs,0,29
-cms-ipf,order1,cmsipf-order1,graph+guidance:nosrc,judge-claude,Strong,7,30
-cms-ipf,order1,cmsipf-order1,graph+guidance:nosrc,judge-claude,Good,8,30
-cms-ipf,order1,cmsipf-order1,graph+guidance:nosrc,judge-claude,Mixed,13,30
-cms-ipf,order1,cmsipf-order1,graph+guidance:nosrc,judge-claude,Poor,2,30
-cms-ipf,order1,cmsipf-order1,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,30
-cms-ipf,order1,cmsipf-order1,graph+guidance:nosrc,judge-gpt,Strong,7,28
-cms-ipf,order1,cmsipf-order1,graph+guidance:nosrc,judge-gpt,Good,10,28
-cms-ipf,order1,cmsipf-order1,graph+guidance:nosrc,judge-gpt,Mixed,9,28
-cms-ipf,order1,cmsipf-order1,graph+guidance:nosrc,judge-gpt,Poor,2,28
-cms-ipf,order1,cmsipf-order1,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,28
-cms-ipf,order1,cmsipf-order1,graph+guidance:src,judge-claude,Strong,6,30
-cms-ipf,order1,cmsipf-order1,graph+guidance:src,judge-claude,Good,17,30
-cms-ipf,order1,cmsipf-order1,graph+guidance:src,judge-claude,Mixed,7,30
-cms-ipf,order1,cmsipf-order1,graph+guidance:src,judge-claude,Poor,0,30
-cms-ipf,order1,cmsipf-order1,graph+guidance:src,judge-claude,Pending SME/Docs,0,30
-cms-ipf,order1,cmsipf-order1,graph+guidance:src,judge-gpt,Strong,7,27
-cms-ipf,order1,cmsipf-order1,graph+guidance:src,judge-gpt,Good,12,27
-cms-ipf,order1,cmsipf-order1,graph+guidance:src,judge-gpt,Mixed,7,27
-cms-ipf,order1,cmsipf-order1,graph+guidance:src,judge-gpt,Poor,1,27
-cms-ipf,order1,cmsipf-order1,graph+guidance:src,judge-gpt,Pending SME/Docs,0,27
-carddemo,order1,carddemo-order1-rep,graph:nosrc,judge-claude,Strong,3,30
-carddemo,order1,carddemo-order1-rep,graph:nosrc,judge-claude,Good,12,30
-carddemo,order1,carddemo-order1-rep,graph:nosrc,judge-claude,Mixed,14,30
-carddemo,order1,carddemo-order1-rep,graph:nosrc,judge-claude,Poor,1,30
-carddemo,order1,carddemo-order1-rep,graph:nosrc,judge-claude,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1-rep,graph:nosrc,judge-gpt,Strong,1,28
-carddemo,order1,carddemo-order1-rep,graph:nosrc,judge-gpt,Good,15,28
-carddemo,order1,carddemo-order1-rep,graph:nosrc,judge-gpt,Mixed,11,28
-carddemo,order1,carddemo-order1-rep,graph:nosrc,judge-gpt,Poor,1,28
-carddemo,order1,carddemo-order1-rep,graph:nosrc,judge-gpt,Pending SME/Docs,0,28
-carddemo,order1,carddemo-order1-rep,graph:src,judge-claude,Strong,2,30
-carddemo,order1,carddemo-order1-rep,graph:src,judge-claude,Good,12,30
-carddemo,order1,carddemo-order1-rep,graph:src,judge-claude,Mixed,15,30
-carddemo,order1,carddemo-order1-rep,graph:src,judge-claude,Poor,1,30
-carddemo,order1,carddemo-order1-rep,graph:src,judge-claude,Pending SME/Docs,0,30
-carddemo,order1,carddemo-order1-rep,graph:src,judge-gpt,Strong,2,28
-carddemo,order1,carddemo-order1-rep,graph:src,judge-gpt,Good,11,28
-carddemo,order1,carddemo-order1-rep,graph:src,judge-gpt,Mixed,13,28
-carddemo,order1,carddemo-order1-rep,graph:src,judge-gpt,Poor,2,28
-carddemo,order1,carddemo-order1-rep,graph:src,judge-gpt,Pending SME/Docs,0,28
-carddemo,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-claude,Strong,3,29
-carddemo,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-claude,Good,16,29
-carddemo,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-claude,Mixed,9,29
-carddemo,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-claude,Poor,1,29
-carddemo,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,29
-carddemo,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-gpt,Strong,3,29
-carddemo,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-gpt,Good,12,29
-carddemo,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-gpt,Mixed,12,29
-carddemo,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-gpt,Poor,2,29
-carddemo,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,29
-carddemo,order1,carddemo-order1-rep,graph+guidance:src,judge-claude,Strong,1,28
-carddemo,order1,carddemo-order1-rep,graph+guidance:src,judge-claude,Good,13,28
-carddemo,order1,carddemo-order1-rep,graph+guidance:src,judge-claude,Mixed,13,28
-carddemo,order1,carddemo-order1-rep,graph+guidance:src,judge-claude,Poor,1,28
-carddemo,order1,carddemo-order1-rep,graph+guidance:src,judge-claude,Pending SME/Docs,0,28
-carddemo,order1,carddemo-order1-rep,graph+guidance:src,judge-gpt,Strong,1,25
-carddemo,order1,carddemo-order1-rep,graph+guidance:src,judge-gpt,Good,8,25
-carddemo,order1,carddemo-order1-rep,graph+guidance:src,judge-gpt,Mixed,14,25
-carddemo,order1,carddemo-order1-rep,graph+guidance:src,judge-gpt,Poor,2,25
-carddemo,order1,carddemo-order1-rep,graph+guidance:src,judge-gpt,Pending SME/Docs,0,25
-carddemo,order1,guidance-variant,graph+guidance:nosrc,judge-claude,Strong,2,30
-carddemo,order1,guidance-variant,graph+guidance:nosrc,judge-claude,Good,18,30
-carddemo,order1,guidance-variant,graph+guidance:nosrc,judge-claude,Mixed,10,30
-carddemo,order1,guidance-variant,graph+guidance:nosrc,judge-claude,Poor,0,30
-carddemo,order1,guidance-variant,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,30
-carddemo,order1,guidance-variant,graph+guidance:nosrc,judge-gpt,Strong,2,29
-carddemo,order1,guidance-variant,graph+guidance:nosrc,judge-gpt,Good,14,29
-carddemo,order1,guidance-variant,graph+guidance:nosrc,judge-gpt,Mixed,13,29
-carddemo,order1,guidance-variant,graph+guidance:nosrc,judge-gpt,Poor,0,29
-carddemo,order1,guidance-variant,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,29
-carddemo,order1,guidance-variant,graph+guidance:src,judge-claude,Strong,1,30
-carddemo,order1,guidance-variant,graph+guidance:src,judge-claude,Good,18,30
-carddemo,order1,guidance-variant,graph+guidance:src,judge-claude,Mixed,10,30
-carddemo,order1,guidance-variant,graph+guidance:src,judge-claude,Poor,1,30
-carddemo,order1,guidance-variant,graph+guidance:src,judge-claude,Pending SME/Docs,0,30
-carddemo,order1,guidance-variant,graph+guidance:src,judge-gpt,Strong,0,26
-carddemo,order1,guidance-variant,graph+guidance:src,judge-gpt,Good,17,26
-carddemo,order1,guidance-variant,graph+guidance:src,judge-gpt,Mixed,8,26
-carddemo,order1,guidance-variant,graph+guidance:src,judge-gpt,Poor,1,26
-carddemo,order1,guidance-variant,graph+guidance:src,judge-gpt,Pending SME/Docs,0,26
-carddemo,mixed-legacy,legacy-mixed,notools:nosrc,judge-claude,Strong,0,2
-carddemo,mixed-legacy,legacy-mixed,notools:nosrc,judge-claude,Good,0,2
-carddemo,mixed-legacy,legacy-mixed,notools:nosrc,judge-claude,Mixed,0,2
-carddemo,mixed-legacy,legacy-mixed,notools:nosrc,judge-claude,Poor,2,2
-carddemo,mixed-legacy,legacy-mixed,notools:nosrc,judge-claude,Pending SME/Docs,0,2
-carddemo,mixed-legacy,legacy-mixed,notools:nosrc,judge-gpt,Strong,0,2
-carddemo,mixed-legacy,legacy-mixed,notools:nosrc,judge-gpt,Good,0,2
-carddemo,mixed-legacy,legacy-mixed,notools:nosrc,judge-gpt,Mixed,0,2
-carddemo,mixed-legacy,legacy-mixed,notools:nosrc,judge-gpt,Poor,2,2
-carddemo,mixed-legacy,legacy-mixed,notools:nosrc,judge-gpt,Pending SME/Docs,0,2
-carddemo,mixed-legacy,legacy-mixed,notools:src,judge-claude,Strong,0,2
-carddemo,mixed-legacy,legacy-mixed,notools:src,judge-claude,Good,1,2
-carddemo,mixed-legacy,legacy-mixed,notools:src,judge-claude,Mixed,0,2
-carddemo,mixed-legacy,legacy-mixed,notools:src,judge-claude,Poor,1,2
-carddemo,mixed-legacy,legacy-mixed,notools:src,judge-claude,Pending SME/Docs,0,2
-carddemo,mixed-legacy,legacy-mixed,notools:src,judge-gpt,Strong,1,2
-carddemo,mixed-legacy,legacy-mixed,notools:src,judge-gpt,Good,0,2
-carddemo,mixed-legacy,legacy-mixed,notools:src,judge-gpt,Mixed,0,2
-carddemo,mixed-legacy,legacy-mixed,notools:src,judge-gpt,Poor,1,2
-carddemo,mixed-legacy,legacy-mixed,notools:src,judge-gpt,Pending SME/Docs,0,2
-carddemo,mixed-legacy,legacy-mixed,hosted:nosrc,judge-claude,Strong,0,2
-carddemo,mixed-legacy,legacy-mixed,hosted:nosrc,judge-claude,Good,1,2
-carddemo,mixed-legacy,legacy-mixed,hosted:nosrc,judge-claude,Mixed,0,2
-carddemo,mixed-legacy,legacy-mixed,hosted:nosrc,judge-claude,Poor,1,2
-carddemo,mixed-legacy,legacy-mixed,hosted:nosrc,judge-claude,Pending SME/Docs,0,2
-carddemo,mixed-legacy,legacy-mixed,hosted:nosrc,judge-gpt,Strong,0,2
-carddemo,mixed-legacy,legacy-mixed,hosted:nosrc,judge-gpt,Good,1,2
-carddemo,mixed-legacy,legacy-mixed,hosted:nosrc,judge-gpt,Mixed,0,2
-carddemo,mixed-legacy,legacy-mixed,hosted:nosrc,judge-gpt,Poor,1,2
-carddemo,mixed-legacy,legacy-mixed,hosted:nosrc,judge-gpt,Pending SME/Docs,0,2
-carddemo,mixed-legacy,legacy-mixed,hosted:src,judge-claude,Strong,0,2
-carddemo,mixed-legacy,legacy-mixed,hosted:src,judge-claude,Good,0,2
-carddemo,mixed-legacy,legacy-mixed,hosted:src,judge-claude,Mixed,2,2
-carddemo,mixed-legacy,legacy-mixed,hosted:src,judge-claude,Poor,0,2
-carddemo,mixed-legacy,legacy-mixed,hosted:src,judge-claude,Pending SME/Docs,0,2
-carddemo,mixed-legacy,legacy-mixed,hosted:src,judge-gpt,Strong,0,2
-carddemo,mixed-legacy,legacy-mixed,hosted:src,judge-gpt,Good,0,2
-carddemo,mixed-legacy,legacy-mixed,hosted:src,judge-gpt,Mixed,2,2
-carddemo,mixed-legacy,legacy-mixed,hosted:src,judge-gpt,Poor,0,2
-carddemo,mixed-legacy,legacy-mixed,hosted:src,judge-gpt,Pending SME/Docs,0,2
-carddemo,mixed-legacy,legacy-mixed,graph:nosrc,judge-claude,Strong,0,2
-carddemo,mixed-legacy,legacy-mixed,graph:nosrc,judge-claude,Good,1,2
-carddemo,mixed-legacy,legacy-mixed,graph:nosrc,judge-claude,Mixed,0,2
-carddemo,mixed-legacy,legacy-mixed,graph:nosrc,judge-claude,Poor,1,2
-carddemo,mixed-legacy,legacy-mixed,graph:nosrc,judge-claude,Pending SME/Docs,0,2
-carddemo,mixed-legacy,legacy-mixed,graph:nosrc,judge-gpt,Strong,0,2
-carddemo,mixed-legacy,legacy-mixed,graph:nosrc,judge-gpt,Good,1,2
-carddemo,mixed-legacy,legacy-mixed,graph:nosrc,judge-gpt,Mixed,0,2
-carddemo,mixed-legacy,legacy-mixed,graph:nosrc,judge-gpt,Poor,1,2
-carddemo,mixed-legacy,legacy-mixed,graph:nosrc,judge-gpt,Pending SME/Docs,0,2
-carddemo,mixed-legacy,legacy-mixed,graph:src,judge-claude,Strong,0,2
-carddemo,mixed-legacy,legacy-mixed,graph:src,judge-claude,Good,1,2
-carddemo,mixed-legacy,legacy-mixed,graph:src,judge-claude,Mixed,0,2
-carddemo,mixed-legacy,legacy-mixed,graph:src,judge-claude,Poor,1,2
-carddemo,mixed-legacy,legacy-mixed,graph:src,judge-claude,Pending SME/Docs,0,2
-carddemo,mixed-legacy,legacy-mixed,graph:src,judge-gpt,Strong,0,2
-carddemo,mixed-legacy,legacy-mixed,graph:src,judge-gpt,Good,1,2
-carddemo,mixed-legacy,legacy-mixed,graph:src,judge-gpt,Mixed,0,2
-carddemo,mixed-legacy,legacy-mixed,graph:src,judge-gpt,Poor,1,2
-carddemo,mixed-legacy,legacy-mixed,graph:src,judge-gpt,Pending SME/Docs,0,2
-carddemo,altitude,replicate-1,graph:nosrc,judge-claude,Strong,0,29
-carddemo,altitude,replicate-1,graph:nosrc,judge-claude,Good,10,29
-carddemo,altitude,replicate-1,graph:nosrc,judge-claude,Mixed,19,29
-carddemo,altitude,replicate-1,graph:nosrc,judge-claude,Poor,0,29
-carddemo,altitude,replicate-1,graph:nosrc,judge-claude,Pending SME/Docs,0,29
-carddemo,altitude,replicate-1,graph:nosrc,judge-gpt,Strong,0,27
-carddemo,altitude,replicate-1,graph:nosrc,judge-gpt,Good,11,27
-carddemo,altitude,replicate-1,graph:nosrc,judge-gpt,Mixed,16,27
-carddemo,altitude,replicate-1,graph:nosrc,judge-gpt,Poor,0,27
-carddemo,altitude,replicate-1,graph:nosrc,judge-gpt,Pending SME/Docs,0,27
-carddemo,altitude,replicate-1,graph:src,judge-claude,Strong,0,29
-carddemo,altitude,replicate-1,graph:src,judge-claude,Good,13,29
-carddemo,altitude,replicate-1,graph:src,judge-claude,Mixed,16,29
-carddemo,altitude,replicate-1,graph:src,judge-claude,Poor,0,29
-carddemo,altitude,replicate-1,graph:src,judge-claude,Pending SME/Docs,0,29
-carddemo,altitude,replicate-1,graph:src,judge-gpt,Strong,0,28
-carddemo,altitude,replicate-1,graph:src,judge-gpt,Good,12,28
-carddemo,altitude,replicate-1,graph:src,judge-gpt,Mixed,16,28
-carddemo,altitude,replicate-1,graph:src,judge-gpt,Poor,0,28
-carddemo,altitude,replicate-1,graph:src,judge-gpt,Pending SME/Docs,0,28
-carddemo,altitude,replicate-1,graph+guidance:nosrc,judge-claude,Strong,0,30
-carddemo,altitude,replicate-1,graph+guidance:nosrc,judge-claude,Good,13,30
-carddemo,altitude,replicate-1,graph+guidance:nosrc,judge-claude,Mixed,17,30
-carddemo,altitude,replicate-1,graph+guidance:nosrc,judge-claude,Poor,0,30
-carddemo,altitude,replicate-1,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,30
-carddemo,altitude,replicate-1,graph+guidance:nosrc,judge-gpt,Strong,0,29
-carddemo,altitude,replicate-1,graph+guidance:nosrc,judge-gpt,Good,10,29
-carddemo,altitude,replicate-1,graph+guidance:nosrc,judge-gpt,Mixed,19,29
-carddemo,altitude,replicate-1,graph+guidance:nosrc,judge-gpt,Poor,0,29
-carddemo,altitude,replicate-1,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,29
-carddemo,altitude,replicate-1,graph+guidance:src,judge-claude,Strong,0,29
-carddemo,altitude,replicate-1,graph+guidance:src,judge-claude,Good,16,29
-carddemo,altitude,replicate-1,graph+guidance:src,judge-claude,Mixed,13,29
-carddemo,altitude,replicate-1,graph+guidance:src,judge-claude,Poor,0,29
-carddemo,altitude,replicate-1,graph+guidance:src,judge-claude,Pending SME/Docs,0,29
-carddemo,altitude,replicate-1,graph+guidance:src,judge-gpt,Strong,0,27
-carddemo,altitude,replicate-1,graph+guidance:src,judge-gpt,Good,9,27
-carddemo,altitude,replicate-1,graph+guidance:src,judge-gpt,Mixed,18,27
-carddemo,altitude,replicate-1,graph+guidance:src,judge-gpt,Poor,0,27
-carddemo,altitude,replicate-1,graph+guidance:src,judge-gpt,Pending SME/Docs,0,27
-carddemo,altitude,replicate-2,graph:nosrc,judge-claude,Strong,0,28
-carddemo,altitude,replicate-2,graph:nosrc,judge-claude,Good,9,28
-carddemo,altitude,replicate-2,graph:nosrc,judge-claude,Mixed,19,28
-carddemo,altitude,replicate-2,graph:nosrc,judge-claude,Poor,0,28
-carddemo,altitude,replicate-2,graph:nosrc,judge-claude,Pending SME/Docs,0,28
-carddemo,altitude,replicate-2,graph:nosrc,judge-gpt,Strong,0,30
-carddemo,altitude,replicate-2,graph:nosrc,judge-gpt,Good,6,30
-carddemo,altitude,replicate-2,graph:nosrc,judge-gpt,Mixed,23,30
-carddemo,altitude,replicate-2,graph:nosrc,judge-gpt,Poor,1,30
-carddemo,altitude,replicate-2,graph:nosrc,judge-gpt,Pending SME/Docs,0,30
-carddemo,altitude,replicate-2,graph:src,judge-claude,Strong,1,30
-carddemo,altitude,replicate-2,graph:src,judge-claude,Good,15,30
-carddemo,altitude,replicate-2,graph:src,judge-claude,Mixed,14,30
-carddemo,altitude,replicate-2,graph:src,judge-claude,Poor,0,30
-carddemo,altitude,replicate-2,graph:src,judge-claude,Pending SME/Docs,0,30
-carddemo,altitude,replicate-2,graph:src,judge-gpt,Strong,1,27
-carddemo,altitude,replicate-2,graph:src,judge-gpt,Good,13,27
-carddemo,altitude,replicate-2,graph:src,judge-gpt,Mixed,13,27
-carddemo,altitude,replicate-2,graph:src,judge-gpt,Poor,0,27
-carddemo,altitude,replicate-2,graph:src,judge-gpt,Pending SME/Docs,0,27
-carddemo,altitude,replicate-2,graph+guidance:nosrc,judge-claude,Strong,0,30
-carddemo,altitude,replicate-2,graph+guidance:nosrc,judge-claude,Good,11,30
-carddemo,altitude,replicate-2,graph+guidance:nosrc,judge-claude,Mixed,19,30
-carddemo,altitude,replicate-2,graph+guidance:nosrc,judge-claude,Poor,0,30
-carddemo,altitude,replicate-2,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,30
-carddemo,altitude,replicate-2,graph+guidance:nosrc,judge-gpt,Strong,0,29
-carddemo,altitude,replicate-2,graph+guidance:nosrc,judge-gpt,Good,8,29
-carddemo,altitude,replicate-2,graph+guidance:nosrc,judge-gpt,Mixed,21,29
-carddemo,altitude,replicate-2,graph+guidance:nosrc,judge-gpt,Poor,0,29
-carddemo,altitude,replicate-2,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,29
-carddemo,altitude,replicate-2,graph+guidance:src,judge-claude,Strong,0,30
-carddemo,altitude,replicate-2,graph+guidance:src,judge-claude,Good,15,30
-carddemo,altitude,replicate-2,graph+guidance:src,judge-claude,Mixed,15,30
-carddemo,altitude,replicate-2,graph+guidance:src,judge-claude,Poor,0,30
-carddemo,altitude,replicate-2,graph+guidance:src,judge-claude,Pending SME/Docs,0,30
-carddemo,altitude,replicate-2,graph+guidance:src,judge-gpt,Strong,0,27
-carddemo,altitude,replicate-2,graph+guidance:src,judge-gpt,Good,12,27
-carddemo,altitude,replicate-2,graph+guidance:src,judge-gpt,Mixed,15,27
-carddemo,altitude,replicate-2,graph+guidance:src,judge-gpt,Poor,0,27
-carddemo,altitude,replicate-2,graph+guidance:src,judge-gpt,Pending SME/Docs,0,27
-carddemo,order1,smaller-sut,notools:src,judge-claude,Strong,0,29
-carddemo,order1,smaller-sut,notools:src,judge-claude,Good,6,29
-carddemo,order1,smaller-sut,notools:src,judge-claude,Mixed,20,29
-carddemo,order1,smaller-sut,notools:src,judge-claude,Poor,3,29
-carddemo,order1,smaller-sut,notools:src,judge-claude,Pending SME/Docs,0,29
-carddemo,order1,smaller-sut,notools:src,judge-gpt,Strong,0,27
-carddemo,order1,smaller-sut,notools:src,judge-gpt,Good,7,27
-carddemo,order1,smaller-sut,notools:src,judge-gpt,Mixed,15,27
-carddemo,order1,smaller-sut,notools:src,judge-gpt,Poor,5,27
-carddemo,order1,smaller-sut,notools:src,judge-gpt,Pending SME/Docs,0,27
-carddemo,order1,smaller-sut,graph:src,judge-claude,Strong,1,29
-carddemo,order1,smaller-sut,graph:src,judge-claude,Good,7,29
-carddemo,order1,smaller-sut,graph:src,judge-claude,Mixed,21,29
-carddemo,order1,smaller-sut,graph:src,judge-claude,Poor,0,29
-carddemo,order1,smaller-sut,graph:src,judge-claude,Pending SME/Docs,0,29
-carddemo,order1,smaller-sut,graph:src,judge-gpt,Strong,1,30
-carddemo,order1,smaller-sut,graph:src,judge-gpt,Good,7,30
-carddemo,order1,smaller-sut,graph:src,judge-gpt,Mixed,22,30
-carddemo,order1,smaller-sut,graph:src,judge-gpt,Poor,0,30
-carddemo,order1,smaller-sut,graph:src,judge-gpt,Pending SME/Docs,0,30
-carddemo,altitude,smoke,graph:src,judge-claude,Strong,0,1
-carddemo,altitude,smoke,graph:src,judge-claude,Good,1,1
-carddemo,altitude,smoke,graph:src,judge-claude,Mixed,0,1
-carddemo,altitude,smoke,graph:src,judge-claude,Poor,0,1
-carddemo,altitude,smoke,graph:src,judge-claude,Pending SME/Docs,0,1
-carddemo,altitude,smoke,graph:src,judge-gpt,Strong,0,1
-carddemo,altitude,smoke,graph:src,judge-gpt,Good,1,1
-carddemo,altitude,smoke,graph:src,judge-gpt,Mixed,0,1
-carddemo,altitude,smoke,graph:src,judge-gpt,Poor,0,1
-carddemo,altitude,smoke,graph:src,judge-gpt,Pending SME/Docs,0,1
-carddemo,altitude,smoke,graph+guidance:nosrc,judge-claude,Strong,0,1
-carddemo,altitude,smoke,graph+guidance:nosrc,judge-claude,Good,0,1
-carddemo,altitude,smoke,graph+guidance:nosrc,judge-claude,Mixed,1,1
-carddemo,altitude,smoke,graph+guidance:nosrc,judge-claude,Poor,0,1
-carddemo,altitude,smoke,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,1
-carddemo,altitude,smoke,graph+guidance:nosrc,judge-gpt,Strong,0,0
-carddemo,altitude,smoke,graph+guidance:nosrc,judge-gpt,Good,0,0
-carddemo,altitude,smoke,graph+guidance:nosrc,judge-gpt,Mixed,0,0
-carddemo,altitude,smoke,graph+guidance:nosrc,judge-gpt,Poor,0,0
-carddemo,altitude,smoke,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,0
+corpus,condition,question_set,run_id,cell,judge,label,count,n_valid
+carddemo,pristine,altitude,carddemo-altitude,notools:nosrc,judge-claude,Strong,0,29
+carddemo,pristine,altitude,carddemo-altitude,notools:nosrc,judge-claude,Good,0,29
+carddemo,pristine,altitude,carddemo-altitude,notools:nosrc,judge-claude,Mixed,1,29
+carddemo,pristine,altitude,carddemo-altitude,notools:nosrc,judge-claude,Poor,22,29
+carddemo,pristine,altitude,carddemo-altitude,notools:nosrc,judge-claude,Pending SME/Docs,6,29
+carddemo,pristine,altitude,carddemo-altitude,notools:nosrc,judge-gpt,Strong,0,28
+carddemo,pristine,altitude,carddemo-altitude,notools:nosrc,judge-gpt,Good,0,28
+carddemo,pristine,altitude,carddemo-altitude,notools:nosrc,judge-gpt,Mixed,0,28
+carddemo,pristine,altitude,carddemo-altitude,notools:nosrc,judge-gpt,Poor,28,28
+carddemo,pristine,altitude,carddemo-altitude,notools:nosrc,judge-gpt,Pending SME/Docs,0,28
+carddemo,pristine,altitude,carddemo-altitude,notools:src,judge-claude,Strong,0,29
+carddemo,pristine,altitude,carddemo-altitude,notools:src,judge-claude,Good,18,29
+carddemo,pristine,altitude,carddemo-altitude,notools:src,judge-claude,Mixed,10,29
+carddemo,pristine,altitude,carddemo-altitude,notools:src,judge-claude,Poor,1,29
+carddemo,pristine,altitude,carddemo-altitude,notools:src,judge-claude,Pending SME/Docs,0,29
+carddemo,pristine,altitude,carddemo-altitude,notools:src,judge-gpt,Strong,0,25
+carddemo,pristine,altitude,carddemo-altitude,notools:src,judge-gpt,Good,12,25
+carddemo,pristine,altitude,carddemo-altitude,notools:src,judge-gpt,Mixed,12,25
+carddemo,pristine,altitude,carddemo-altitude,notools:src,judge-gpt,Poor,1,25
+carddemo,pristine,altitude,carddemo-altitude,notools:src,judge-gpt,Pending SME/Docs,0,25
+carddemo,pristine,altitude,carddemo-altitude,hosted:nosrc,judge-claude,Strong,0,30
+carddemo,pristine,altitude,carddemo-altitude,hosted:nosrc,judge-claude,Good,15,30
+carddemo,pristine,altitude,carddemo-altitude,hosted:nosrc,judge-claude,Mixed,15,30
+carddemo,pristine,altitude,carddemo-altitude,hosted:nosrc,judge-claude,Poor,0,30
+carddemo,pristine,altitude,carddemo-altitude,hosted:nosrc,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,altitude,carddemo-altitude,hosted:nosrc,judge-gpt,Strong,0,28
+carddemo,pristine,altitude,carddemo-altitude,hosted:nosrc,judge-gpt,Good,12,28
+carddemo,pristine,altitude,carddemo-altitude,hosted:nosrc,judge-gpt,Mixed,16,28
+carddemo,pristine,altitude,carddemo-altitude,hosted:nosrc,judge-gpt,Poor,0,28
+carddemo,pristine,altitude,carddemo-altitude,hosted:nosrc,judge-gpt,Pending SME/Docs,0,28
+carddemo,pristine,altitude,carddemo-altitude,hosted:src,judge-claude,Strong,0,30
+carddemo,pristine,altitude,carddemo-altitude,hosted:src,judge-claude,Good,15,30
+carddemo,pristine,altitude,carddemo-altitude,hosted:src,judge-claude,Mixed,15,30
+carddemo,pristine,altitude,carddemo-altitude,hosted:src,judge-claude,Poor,0,30
+carddemo,pristine,altitude,carddemo-altitude,hosted:src,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,altitude,carddemo-altitude,hosted:src,judge-gpt,Strong,0,29
+carddemo,pristine,altitude,carddemo-altitude,hosted:src,judge-gpt,Good,16,29
+carddemo,pristine,altitude,carddemo-altitude,hosted:src,judge-gpt,Mixed,13,29
+carddemo,pristine,altitude,carddemo-altitude,hosted:src,judge-gpt,Poor,0,29
+carddemo,pristine,altitude,carddemo-altitude,hosted:src,judge-gpt,Pending SME/Docs,0,29
+carddemo,pristine,altitude,carddemo-altitude,graph:nosrc,judge-claude,Strong,0,30
+carddemo,pristine,altitude,carddemo-altitude,graph:nosrc,judge-claude,Good,13,30
+carddemo,pristine,altitude,carddemo-altitude,graph:nosrc,judge-claude,Mixed,17,30
+carddemo,pristine,altitude,carddemo-altitude,graph:nosrc,judge-claude,Poor,0,30
+carddemo,pristine,altitude,carddemo-altitude,graph:nosrc,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,altitude,carddemo-altitude,graph:nosrc,judge-gpt,Strong,0,23
+carddemo,pristine,altitude,carddemo-altitude,graph:nosrc,judge-gpt,Good,10,23
+carddemo,pristine,altitude,carddemo-altitude,graph:nosrc,judge-gpt,Mixed,12,23
+carddemo,pristine,altitude,carddemo-altitude,graph:nosrc,judge-gpt,Poor,1,23
+carddemo,pristine,altitude,carddemo-altitude,graph:nosrc,judge-gpt,Pending SME/Docs,0,23
+carddemo,pristine,altitude,carddemo-altitude,graph:src,judge-claude,Strong,0,29
+carddemo,pristine,altitude,carddemo-altitude,graph:src,judge-claude,Good,14,29
+carddemo,pristine,altitude,carddemo-altitude,graph:src,judge-claude,Mixed,14,29
+carddemo,pristine,altitude,carddemo-altitude,graph:src,judge-claude,Poor,1,29
+carddemo,pristine,altitude,carddemo-altitude,graph:src,judge-claude,Pending SME/Docs,0,29
+carddemo,pristine,altitude,carddemo-altitude,graph:src,judge-gpt,Strong,0,27
+carddemo,pristine,altitude,carddemo-altitude,graph:src,judge-gpt,Good,15,27
+carddemo,pristine,altitude,carddemo-altitude,graph:src,judge-gpt,Mixed,12,27
+carddemo,pristine,altitude,carddemo-altitude,graph:src,judge-gpt,Poor,0,27
+carddemo,pristine,altitude,carddemo-altitude,graph:src,judge-gpt,Pending SME/Docs,0,27
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:nosrc,judge-claude,Strong,0,30
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:nosrc,judge-claude,Good,8,30
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:nosrc,judge-claude,Mixed,22,30
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:nosrc,judge-claude,Poor,0,30
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:nosrc,judge-gpt,Strong,0,28
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:nosrc,judge-gpt,Good,11,28
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:nosrc,judge-gpt,Mixed,17,28
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:nosrc,judge-gpt,Poor,0,28
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,28
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:src,judge-claude,Strong,0,29
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:src,judge-claude,Good,13,29
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:src,judge-claude,Mixed,16,29
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:src,judge-claude,Poor,0,29
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:src,judge-claude,Pending SME/Docs,0,29
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:src,judge-gpt,Strong,0,30
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:src,judge-gpt,Good,14,30
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:src,judge-gpt,Mixed,16,30
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:src,judge-gpt,Poor,0,30
+carddemo,pristine,altitude,carddemo-altitude,graph+guidance:src,judge-gpt,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1,notools:nosrc,judge-claude,Strong,0,30
+carddemo,pristine,order1,carddemo-order1,notools:nosrc,judge-claude,Good,2,30
+carddemo,pristine,order1,carddemo-order1,notools:nosrc,judge-claude,Mixed,5,30
+carddemo,pristine,order1,carddemo-order1,notools:nosrc,judge-claude,Poor,15,30
+carddemo,pristine,order1,carddemo-order1,notools:nosrc,judge-claude,Pending SME/Docs,8,30
+carddemo,pristine,order1,carddemo-order1,notools:nosrc,judge-gpt,Strong,0,30
+carddemo,pristine,order1,carddemo-order1,notools:nosrc,judge-gpt,Good,2,30
+carddemo,pristine,order1,carddemo-order1,notools:nosrc,judge-gpt,Mixed,6,30
+carddemo,pristine,order1,carddemo-order1,notools:nosrc,judge-gpt,Poor,22,30
+carddemo,pristine,order1,carddemo-order1,notools:nosrc,judge-gpt,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1,notools:src,judge-claude,Strong,2,30
+carddemo,pristine,order1,carddemo-order1,notools:src,judge-claude,Good,14,30
+carddemo,pristine,order1,carddemo-order1,notools:src,judge-claude,Mixed,13,30
+carddemo,pristine,order1,carddemo-order1,notools:src,judge-claude,Poor,1,30
+carddemo,pristine,order1,carddemo-order1,notools:src,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1,notools:src,judge-gpt,Strong,1,30
+carddemo,pristine,order1,carddemo-order1,notools:src,judge-gpt,Good,16,30
+carddemo,pristine,order1,carddemo-order1,notools:src,judge-gpt,Mixed,11,30
+carddemo,pristine,order1,carddemo-order1,notools:src,judge-gpt,Poor,2,30
+carddemo,pristine,order1,carddemo-order1,notools:src,judge-gpt,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1,hosted:nosrc,judge-claude,Strong,1,30
+carddemo,pristine,order1,carddemo-order1,hosted:nosrc,judge-claude,Good,14,30
+carddemo,pristine,order1,carddemo-order1,hosted:nosrc,judge-claude,Mixed,12,30
+carddemo,pristine,order1,carddemo-order1,hosted:nosrc,judge-claude,Poor,3,30
+carddemo,pristine,order1,carddemo-order1,hosted:nosrc,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1,hosted:nosrc,judge-gpt,Strong,1,30
+carddemo,pristine,order1,carddemo-order1,hosted:nosrc,judge-gpt,Good,10,30
+carddemo,pristine,order1,carddemo-order1,hosted:nosrc,judge-gpt,Mixed,15,30
+carddemo,pristine,order1,carddemo-order1,hosted:nosrc,judge-gpt,Poor,4,30
+carddemo,pristine,order1,carddemo-order1,hosted:nosrc,judge-gpt,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1,hosted:src,judge-claude,Strong,1,30
+carddemo,pristine,order1,carddemo-order1,hosted:src,judge-claude,Good,16,30
+carddemo,pristine,order1,carddemo-order1,hosted:src,judge-claude,Mixed,12,30
+carddemo,pristine,order1,carddemo-order1,hosted:src,judge-claude,Poor,1,30
+carddemo,pristine,order1,carddemo-order1,hosted:src,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1,hosted:src,judge-gpt,Strong,1,30
+carddemo,pristine,order1,carddemo-order1,hosted:src,judge-gpt,Good,13,30
+carddemo,pristine,order1,carddemo-order1,hosted:src,judge-gpt,Mixed,13,30
+carddemo,pristine,order1,carddemo-order1,hosted:src,judge-gpt,Poor,3,30
+carddemo,pristine,order1,carddemo-order1,hosted:src,judge-gpt,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1,graph:nosrc,judge-claude,Strong,1,30
+carddemo,pristine,order1,carddemo-order1,graph:nosrc,judge-claude,Good,16,30
+carddemo,pristine,order1,carddemo-order1,graph:nosrc,judge-claude,Mixed,11,30
+carddemo,pristine,order1,carddemo-order1,graph:nosrc,judge-claude,Poor,2,30
+carddemo,pristine,order1,carddemo-order1,graph:nosrc,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1,graph:nosrc,judge-gpt,Strong,0,30
+carddemo,pristine,order1,carddemo-order1,graph:nosrc,judge-gpt,Good,16,30
+carddemo,pristine,order1,carddemo-order1,graph:nosrc,judge-gpt,Mixed,11,30
+carddemo,pristine,order1,carddemo-order1,graph:nosrc,judge-gpt,Poor,3,30
+carddemo,pristine,order1,carddemo-order1,graph:nosrc,judge-gpt,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1,graph:src,judge-claude,Strong,2,30
+carddemo,pristine,order1,carddemo-order1,graph:src,judge-claude,Good,15,30
+carddemo,pristine,order1,carddemo-order1,graph:src,judge-claude,Mixed,13,30
+carddemo,pristine,order1,carddemo-order1,graph:src,judge-claude,Poor,0,30
+carddemo,pristine,order1,carddemo-order1,graph:src,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1,graph:src,judge-gpt,Strong,1,30
+carddemo,pristine,order1,carddemo-order1,graph:src,judge-gpt,Good,12,30
+carddemo,pristine,order1,carddemo-order1,graph:src,judge-gpt,Mixed,15,30
+carddemo,pristine,order1,carddemo-order1,graph:src,judge-gpt,Poor,1,30
+carddemo,pristine,order1,carddemo-order1,graph:src,judge-gpt,Pending SME/Docs,1,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:nosrc,judge-claude,Strong,1,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:nosrc,judge-claude,Good,16,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:nosrc,judge-claude,Mixed,12,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:nosrc,judge-claude,Poor,1,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:nosrc,judge-gpt,Strong,1,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:nosrc,judge-gpt,Good,13,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:nosrc,judge-gpt,Mixed,14,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:nosrc,judge-gpt,Poor,2,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:src,judge-claude,Strong,1,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:src,judge-claude,Good,20,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:src,judge-claude,Mixed,9,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:src,judge-claude,Poor,0,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:src,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:src,judge-gpt,Strong,3,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:src,judge-gpt,Good,14,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:src,judge-gpt,Mixed,12,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:src,judge-gpt,Poor,1,30
+carddemo,pristine,order1,carddemo-order1,graph+guidance:src,judge-gpt,Pending SME/Docs,0,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:nosrc,judge-claude,Strong,0,29
+carddemo,renamed,order1,carddemo-order1-renamed,notools:nosrc,judge-claude,Good,0,29
+carddemo,renamed,order1,carddemo-order1-renamed,notools:nosrc,judge-claude,Mixed,1,29
+carddemo,renamed,order1,carddemo-order1-renamed,notools:nosrc,judge-claude,Poor,16,29
+carddemo,renamed,order1,carddemo-order1-renamed,notools:nosrc,judge-claude,Pending SME/Docs,12,29
+carddemo,renamed,order1,carddemo-order1-renamed,notools:nosrc,judge-gpt,Strong,0,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:nosrc,judge-gpt,Good,0,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:nosrc,judge-gpt,Mixed,7,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:nosrc,judge-gpt,Poor,23,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:nosrc,judge-gpt,Pending SME/Docs,0,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:src,judge-claude,Strong,1,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:src,judge-claude,Good,12,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:src,judge-claude,Mixed,15,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:src,judge-claude,Poor,2,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:src,judge-claude,Pending SME/Docs,0,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:src,judge-gpt,Strong,0,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:src,judge-gpt,Good,12,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:src,judge-gpt,Mixed,17,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:src,judge-gpt,Poor,1,30
+carddemo,renamed,order1,carddemo-order1-renamed,notools:src,judge-gpt,Pending SME/Docs,0,30
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:nosrc,judge-claude,Strong,0,30
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:nosrc,judge-claude,Good,0,30
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:nosrc,judge-claude,Mixed,1,30
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:nosrc,judge-claude,Poor,22,30
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:nosrc,judge-claude,Pending SME/Docs,7,30
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:nosrc,judge-gpt,Strong,0,29
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:nosrc,judge-gpt,Good,0,29
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:nosrc,judge-gpt,Mixed,1,29
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:nosrc,judge-gpt,Poor,24,29
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:nosrc,judge-gpt,Pending SME/Docs,4,29
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:src,judge-claude,Strong,0,30
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:src,judge-claude,Good,15,30
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:src,judge-claude,Mixed,15,30
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:src,judge-claude,Poor,0,30
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:src,judge-claude,Pending SME/Docs,0,30
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:src,judge-gpt,Strong,0,29
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:src,judge-gpt,Good,15,29
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:src,judge-gpt,Mixed,13,29
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:src,judge-gpt,Poor,1,29
+cms-ipf,pristine,altitude,cmsipf-altitude,notools:src,judge-gpt,Pending SME/Docs,0,29
+cms-ipf,pristine,order1,cmsipf-order1,notools:nosrc,judge-claude,Strong,0,30
+cms-ipf,pristine,order1,cmsipf-order1,notools:nosrc,judge-claude,Good,0,30
+cms-ipf,pristine,order1,cmsipf-order1,notools:nosrc,judge-claude,Mixed,0,30
+cms-ipf,pristine,order1,cmsipf-order1,notools:nosrc,judge-claude,Poor,23,30
+cms-ipf,pristine,order1,cmsipf-order1,notools:nosrc,judge-claude,Pending SME/Docs,7,30
+cms-ipf,pristine,order1,cmsipf-order1,notools:nosrc,judge-gpt,Strong,0,29
+cms-ipf,pristine,order1,cmsipf-order1,notools:nosrc,judge-gpt,Good,0,29
+cms-ipf,pristine,order1,cmsipf-order1,notools:nosrc,judge-gpt,Mixed,0,29
+cms-ipf,pristine,order1,cmsipf-order1,notools:nosrc,judge-gpt,Poor,29,29
+cms-ipf,pristine,order1,cmsipf-order1,notools:nosrc,judge-gpt,Pending SME/Docs,0,29
+cms-ipf,pristine,order1,cmsipf-order1,notools:src,judge-claude,Strong,7,30
+cms-ipf,pristine,order1,cmsipf-order1,notools:src,judge-claude,Good,12,30
+cms-ipf,pristine,order1,cmsipf-order1,notools:src,judge-claude,Mixed,10,30
+cms-ipf,pristine,order1,cmsipf-order1,notools:src,judge-claude,Poor,1,30
+cms-ipf,pristine,order1,cmsipf-order1,notools:src,judge-claude,Pending SME/Docs,0,30
+cms-ipf,pristine,order1,cmsipf-order1,notools:src,judge-gpt,Strong,6,30
+cms-ipf,pristine,order1,cmsipf-order1,notools:src,judge-gpt,Good,15,30
+cms-ipf,pristine,order1,cmsipf-order1,notools:src,judge-gpt,Mixed,8,30
+cms-ipf,pristine,order1,cmsipf-order1,notools:src,judge-gpt,Poor,1,30
+cms-ipf,pristine,order1,cmsipf-order1,notools:src,judge-gpt,Pending SME/Docs,0,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:nosrc,judge-claude,Strong,6,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:nosrc,judge-claude,Good,9,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:nosrc,judge-claude,Mixed,14,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:nosrc,judge-claude,Poor,1,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:nosrc,judge-claude,Pending SME/Docs,0,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:nosrc,judge-gpt,Strong,6,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:nosrc,judge-gpt,Good,14,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:nosrc,judge-gpt,Mixed,8,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:nosrc,judge-gpt,Poor,2,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:nosrc,judge-gpt,Pending SME/Docs,0,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:src,judge-claude,Strong,5,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:src,judge-claude,Good,13,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:src,judge-claude,Mixed,12,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:src,judge-claude,Poor,0,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:src,judge-claude,Pending SME/Docs,0,30
+cms-ipf,pristine,order1,cmsipf-order1,hosted:src,judge-gpt,Strong,5,28
+cms-ipf,pristine,order1,cmsipf-order1,hosted:src,judge-gpt,Good,15,28
+cms-ipf,pristine,order1,cmsipf-order1,hosted:src,judge-gpt,Mixed,8,28
+cms-ipf,pristine,order1,cmsipf-order1,hosted:src,judge-gpt,Poor,0,28
+cms-ipf,pristine,order1,cmsipf-order1,hosted:src,judge-gpt,Pending SME/Docs,0,28
+cms-ipf,pristine,order1,cmsipf-order1,graph:nosrc,judge-claude,Strong,6,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:nosrc,judge-claude,Good,12,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:nosrc,judge-claude,Mixed,9,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:nosrc,judge-claude,Poor,3,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:nosrc,judge-claude,Pending SME/Docs,0,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:nosrc,judge-gpt,Strong,7,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:nosrc,judge-gpt,Good,13,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:nosrc,judge-gpt,Mixed,8,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:nosrc,judge-gpt,Poor,2,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:nosrc,judge-gpt,Pending SME/Docs,0,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:src,judge-claude,Strong,7,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:src,judge-claude,Good,13,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:src,judge-claude,Mixed,9,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:src,judge-claude,Poor,1,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:src,judge-claude,Pending SME/Docs,0,30
+cms-ipf,pristine,order1,cmsipf-order1,graph:src,judge-gpt,Strong,6,29
+cms-ipf,pristine,order1,cmsipf-order1,graph:src,judge-gpt,Good,14,29
+cms-ipf,pristine,order1,cmsipf-order1,graph:src,judge-gpt,Mixed,8,29
+cms-ipf,pristine,order1,cmsipf-order1,graph:src,judge-gpt,Poor,1,29
+cms-ipf,pristine,order1,cmsipf-order1,graph:src,judge-gpt,Pending SME/Docs,0,29
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:nosrc,judge-claude,Strong,7,30
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:nosrc,judge-claude,Good,8,30
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:nosrc,judge-claude,Mixed,13,30
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:nosrc,judge-claude,Poor,2,30
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,30
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:nosrc,judge-gpt,Strong,7,28
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:nosrc,judge-gpt,Good,10,28
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:nosrc,judge-gpt,Mixed,9,28
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:nosrc,judge-gpt,Poor,2,28
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,28
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:src,judge-claude,Strong,6,30
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:src,judge-claude,Good,17,30
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:src,judge-claude,Mixed,7,30
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:src,judge-claude,Poor,0,30
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:src,judge-claude,Pending SME/Docs,0,30
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:src,judge-gpt,Strong,7,27
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:src,judge-gpt,Good,12,27
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:src,judge-gpt,Mixed,7,27
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:src,judge-gpt,Poor,1,27
+cms-ipf,pristine,order1,cmsipf-order1,graph+guidance:src,judge-gpt,Pending SME/Docs,0,27
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:nosrc,judge-claude,Strong,0,30
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:nosrc,judge-claude,Good,0,30
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:nosrc,judge-claude,Mixed,0,30
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:nosrc,judge-claude,Poor,19,30
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:nosrc,judge-claude,Pending SME/Docs,11,30
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:nosrc,judge-gpt,Strong,0,25
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:nosrc,judge-gpt,Good,0,25
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:nosrc,judge-gpt,Mixed,0,25
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:nosrc,judge-gpt,Poor,25,25
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:nosrc,judge-gpt,Pending SME/Docs,0,25
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:src,judge-claude,Strong,5,30
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:src,judge-claude,Good,16,30
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:src,judge-claude,Mixed,7,30
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:src,judge-claude,Poor,2,30
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:src,judge-claude,Pending SME/Docs,0,30
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:src,judge-gpt,Strong,3,28
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:src,judge-gpt,Good,18,28
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:src,judge-gpt,Mixed,6,28
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:src,judge-gpt,Poor,1,28
+cms-ipf,renamed,order1,cmsipf-order1-renamed,notools:src,judge-gpt,Pending SME/Docs,0,28
+carddemo,pristine,order1,carddemo-order1-rep,graph:nosrc,judge-claude,Strong,3,30
+carddemo,pristine,order1,carddemo-order1-rep,graph:nosrc,judge-claude,Good,12,30
+carddemo,pristine,order1,carddemo-order1-rep,graph:nosrc,judge-claude,Mixed,14,30
+carddemo,pristine,order1,carddemo-order1-rep,graph:nosrc,judge-claude,Poor,1,30
+carddemo,pristine,order1,carddemo-order1-rep,graph:nosrc,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1-rep,graph:nosrc,judge-gpt,Strong,1,28
+carddemo,pristine,order1,carddemo-order1-rep,graph:nosrc,judge-gpt,Good,15,28
+carddemo,pristine,order1,carddemo-order1-rep,graph:nosrc,judge-gpt,Mixed,11,28
+carddemo,pristine,order1,carddemo-order1-rep,graph:nosrc,judge-gpt,Poor,1,28
+carddemo,pristine,order1,carddemo-order1-rep,graph:nosrc,judge-gpt,Pending SME/Docs,0,28
+carddemo,pristine,order1,carddemo-order1-rep,graph:src,judge-claude,Strong,2,30
+carddemo,pristine,order1,carddemo-order1-rep,graph:src,judge-claude,Good,12,30
+carddemo,pristine,order1,carddemo-order1-rep,graph:src,judge-claude,Mixed,15,30
+carddemo,pristine,order1,carddemo-order1-rep,graph:src,judge-claude,Poor,1,30
+carddemo,pristine,order1,carddemo-order1-rep,graph:src,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,order1,carddemo-order1-rep,graph:src,judge-gpt,Strong,2,28
+carddemo,pristine,order1,carddemo-order1-rep,graph:src,judge-gpt,Good,11,28
+carddemo,pristine,order1,carddemo-order1-rep,graph:src,judge-gpt,Mixed,13,28
+carddemo,pristine,order1,carddemo-order1-rep,graph:src,judge-gpt,Poor,2,28
+carddemo,pristine,order1,carddemo-order1-rep,graph:src,judge-gpt,Pending SME/Docs,0,28
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-claude,Strong,3,29
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-claude,Good,16,29
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-claude,Mixed,9,29
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-claude,Poor,1,29
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,29
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-gpt,Strong,3,29
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-gpt,Good,12,29
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-gpt,Mixed,12,29
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-gpt,Poor,2,29
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,29
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:src,judge-claude,Strong,1,28
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:src,judge-claude,Good,13,28
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:src,judge-claude,Mixed,13,28
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:src,judge-claude,Poor,1,28
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:src,judge-claude,Pending SME/Docs,0,28
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:src,judge-gpt,Strong,1,25
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:src,judge-gpt,Good,8,25
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:src,judge-gpt,Mixed,14,25
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:src,judge-gpt,Poor,2,25
+carddemo,pristine,order1,carddemo-order1-rep,graph+guidance:src,judge-gpt,Pending SME/Docs,0,25
+carddemo,pristine,order1,guidance-variant,graph+guidance:nosrc,judge-claude,Strong,2,30
+carddemo,pristine,order1,guidance-variant,graph+guidance:nosrc,judge-claude,Good,18,30
+carddemo,pristine,order1,guidance-variant,graph+guidance:nosrc,judge-claude,Mixed,10,30
+carddemo,pristine,order1,guidance-variant,graph+guidance:nosrc,judge-claude,Poor,0,30
+carddemo,pristine,order1,guidance-variant,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,order1,guidance-variant,graph+guidance:nosrc,judge-gpt,Strong,2,29
+carddemo,pristine,order1,guidance-variant,graph+guidance:nosrc,judge-gpt,Good,14,29
+carddemo,pristine,order1,guidance-variant,graph+guidance:nosrc,judge-gpt,Mixed,13,29
+carddemo,pristine,order1,guidance-variant,graph+guidance:nosrc,judge-gpt,Poor,0,29
+carddemo,pristine,order1,guidance-variant,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,29
+carddemo,pristine,order1,guidance-variant,graph+guidance:src,judge-claude,Strong,1,30
+carddemo,pristine,order1,guidance-variant,graph+guidance:src,judge-claude,Good,18,30
+carddemo,pristine,order1,guidance-variant,graph+guidance:src,judge-claude,Mixed,10,30
+carddemo,pristine,order1,guidance-variant,graph+guidance:src,judge-claude,Poor,1,30
+carddemo,pristine,order1,guidance-variant,graph+guidance:src,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,order1,guidance-variant,graph+guidance:src,judge-gpt,Strong,0,26
+carddemo,pristine,order1,guidance-variant,graph+guidance:src,judge-gpt,Good,17,26
+carddemo,pristine,order1,guidance-variant,graph+guidance:src,judge-gpt,Mixed,8,26
+carddemo,pristine,order1,guidance-variant,graph+guidance:src,judge-gpt,Poor,1,26
+carddemo,pristine,order1,guidance-variant,graph+guidance:src,judge-gpt,Pending SME/Docs,0,26
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:nosrc,judge-claude,Strong,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:nosrc,judge-claude,Good,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:nosrc,judge-claude,Mixed,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:nosrc,judge-claude,Poor,2,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:nosrc,judge-claude,Pending SME/Docs,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:nosrc,judge-gpt,Strong,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:nosrc,judge-gpt,Good,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:nosrc,judge-gpt,Mixed,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:nosrc,judge-gpt,Poor,2,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:nosrc,judge-gpt,Pending SME/Docs,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:src,judge-claude,Strong,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:src,judge-claude,Good,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:src,judge-claude,Mixed,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:src,judge-claude,Poor,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:src,judge-claude,Pending SME/Docs,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:src,judge-gpt,Strong,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:src,judge-gpt,Good,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:src,judge-gpt,Mixed,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:src,judge-gpt,Poor,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,notools:src,judge-gpt,Pending SME/Docs,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:nosrc,judge-claude,Strong,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:nosrc,judge-claude,Good,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:nosrc,judge-claude,Mixed,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:nosrc,judge-claude,Poor,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:nosrc,judge-claude,Pending SME/Docs,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:nosrc,judge-gpt,Strong,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:nosrc,judge-gpt,Good,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:nosrc,judge-gpt,Mixed,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:nosrc,judge-gpt,Poor,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:nosrc,judge-gpt,Pending SME/Docs,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:src,judge-claude,Strong,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:src,judge-claude,Good,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:src,judge-claude,Mixed,2,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:src,judge-claude,Poor,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:src,judge-claude,Pending SME/Docs,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:src,judge-gpt,Strong,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:src,judge-gpt,Good,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:src,judge-gpt,Mixed,2,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:src,judge-gpt,Poor,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,hosted:src,judge-gpt,Pending SME/Docs,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:nosrc,judge-claude,Strong,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:nosrc,judge-claude,Good,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:nosrc,judge-claude,Mixed,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:nosrc,judge-claude,Poor,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:nosrc,judge-claude,Pending SME/Docs,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:nosrc,judge-gpt,Strong,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:nosrc,judge-gpt,Good,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:nosrc,judge-gpt,Mixed,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:nosrc,judge-gpt,Poor,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:nosrc,judge-gpt,Pending SME/Docs,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:src,judge-claude,Strong,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:src,judge-claude,Good,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:src,judge-claude,Mixed,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:src,judge-claude,Poor,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:src,judge-claude,Pending SME/Docs,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:src,judge-gpt,Strong,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:src,judge-gpt,Good,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:src,judge-gpt,Mixed,0,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:src,judge-gpt,Poor,1,2
+carddemo,pristine,mixed-legacy,legacy-mixed,graph:src,judge-gpt,Pending SME/Docs,0,2
+carddemo,pristine,altitude,replicate-1,graph:nosrc,judge-claude,Strong,0,29
+carddemo,pristine,altitude,replicate-1,graph:nosrc,judge-claude,Good,10,29
+carddemo,pristine,altitude,replicate-1,graph:nosrc,judge-claude,Mixed,19,29
+carddemo,pristine,altitude,replicate-1,graph:nosrc,judge-claude,Poor,0,29
+carddemo,pristine,altitude,replicate-1,graph:nosrc,judge-claude,Pending SME/Docs,0,29
+carddemo,pristine,altitude,replicate-1,graph:nosrc,judge-gpt,Strong,0,27
+carddemo,pristine,altitude,replicate-1,graph:nosrc,judge-gpt,Good,11,27
+carddemo,pristine,altitude,replicate-1,graph:nosrc,judge-gpt,Mixed,16,27
+carddemo,pristine,altitude,replicate-1,graph:nosrc,judge-gpt,Poor,0,27
+carddemo,pristine,altitude,replicate-1,graph:nosrc,judge-gpt,Pending SME/Docs,0,27
+carddemo,pristine,altitude,replicate-1,graph:src,judge-claude,Strong,0,29
+carddemo,pristine,altitude,replicate-1,graph:src,judge-claude,Good,13,29
+carddemo,pristine,altitude,replicate-1,graph:src,judge-claude,Mixed,16,29
+carddemo,pristine,altitude,replicate-1,graph:src,judge-claude,Poor,0,29
+carddemo,pristine,altitude,replicate-1,graph:src,judge-claude,Pending SME/Docs,0,29
+carddemo,pristine,altitude,replicate-1,graph:src,judge-gpt,Strong,0,28
+carddemo,pristine,altitude,replicate-1,graph:src,judge-gpt,Good,12,28
+carddemo,pristine,altitude,replicate-1,graph:src,judge-gpt,Mixed,16,28
+carddemo,pristine,altitude,replicate-1,graph:src,judge-gpt,Poor,0,28
+carddemo,pristine,altitude,replicate-1,graph:src,judge-gpt,Pending SME/Docs,0,28
+carddemo,pristine,altitude,replicate-1,graph+guidance:nosrc,judge-claude,Strong,0,30
+carddemo,pristine,altitude,replicate-1,graph+guidance:nosrc,judge-claude,Good,13,30
+carddemo,pristine,altitude,replicate-1,graph+guidance:nosrc,judge-claude,Mixed,17,30
+carddemo,pristine,altitude,replicate-1,graph+guidance:nosrc,judge-claude,Poor,0,30
+carddemo,pristine,altitude,replicate-1,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,altitude,replicate-1,graph+guidance:nosrc,judge-gpt,Strong,0,29
+carddemo,pristine,altitude,replicate-1,graph+guidance:nosrc,judge-gpt,Good,10,29
+carddemo,pristine,altitude,replicate-1,graph+guidance:nosrc,judge-gpt,Mixed,19,29
+carddemo,pristine,altitude,replicate-1,graph+guidance:nosrc,judge-gpt,Poor,0,29
+carddemo,pristine,altitude,replicate-1,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,29
+carddemo,pristine,altitude,replicate-1,graph+guidance:src,judge-claude,Strong,0,29
+carddemo,pristine,altitude,replicate-1,graph+guidance:src,judge-claude,Good,16,29
+carddemo,pristine,altitude,replicate-1,graph+guidance:src,judge-claude,Mixed,13,29
+carddemo,pristine,altitude,replicate-1,graph+guidance:src,judge-claude,Poor,0,29
+carddemo,pristine,altitude,replicate-1,graph+guidance:src,judge-claude,Pending SME/Docs,0,29
+carddemo,pristine,altitude,replicate-1,graph+guidance:src,judge-gpt,Strong,0,27
+carddemo,pristine,altitude,replicate-1,graph+guidance:src,judge-gpt,Good,9,27
+carddemo,pristine,altitude,replicate-1,graph+guidance:src,judge-gpt,Mixed,18,27
+carddemo,pristine,altitude,replicate-1,graph+guidance:src,judge-gpt,Poor,0,27
+carddemo,pristine,altitude,replicate-1,graph+guidance:src,judge-gpt,Pending SME/Docs,0,27
+carddemo,pristine,altitude,replicate-2,graph:nosrc,judge-claude,Strong,0,28
+carddemo,pristine,altitude,replicate-2,graph:nosrc,judge-claude,Good,9,28
+carddemo,pristine,altitude,replicate-2,graph:nosrc,judge-claude,Mixed,19,28
+carddemo,pristine,altitude,replicate-2,graph:nosrc,judge-claude,Poor,0,28
+carddemo,pristine,altitude,replicate-2,graph:nosrc,judge-claude,Pending SME/Docs,0,28
+carddemo,pristine,altitude,replicate-2,graph:nosrc,judge-gpt,Strong,0,30
+carddemo,pristine,altitude,replicate-2,graph:nosrc,judge-gpt,Good,6,30
+carddemo,pristine,altitude,replicate-2,graph:nosrc,judge-gpt,Mixed,23,30
+carddemo,pristine,altitude,replicate-2,graph:nosrc,judge-gpt,Poor,1,30
+carddemo,pristine,altitude,replicate-2,graph:nosrc,judge-gpt,Pending SME/Docs,0,30
+carddemo,pristine,altitude,replicate-2,graph:src,judge-claude,Strong,1,30
+carddemo,pristine,altitude,replicate-2,graph:src,judge-claude,Good,15,30
+carddemo,pristine,altitude,replicate-2,graph:src,judge-claude,Mixed,14,30
+carddemo,pristine,altitude,replicate-2,graph:src,judge-claude,Poor,0,30
+carddemo,pristine,altitude,replicate-2,graph:src,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,altitude,replicate-2,graph:src,judge-gpt,Strong,1,27
+carddemo,pristine,altitude,replicate-2,graph:src,judge-gpt,Good,13,27
+carddemo,pristine,altitude,replicate-2,graph:src,judge-gpt,Mixed,13,27
+carddemo,pristine,altitude,replicate-2,graph:src,judge-gpt,Poor,0,27
+carddemo,pristine,altitude,replicate-2,graph:src,judge-gpt,Pending SME/Docs,0,27
+carddemo,pristine,altitude,replicate-2,graph+guidance:nosrc,judge-claude,Strong,0,30
+carddemo,pristine,altitude,replicate-2,graph+guidance:nosrc,judge-claude,Good,11,30
+carddemo,pristine,altitude,replicate-2,graph+guidance:nosrc,judge-claude,Mixed,19,30
+carddemo,pristine,altitude,replicate-2,graph+guidance:nosrc,judge-claude,Poor,0,30
+carddemo,pristine,altitude,replicate-2,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,altitude,replicate-2,graph+guidance:nosrc,judge-gpt,Strong,0,29
+carddemo,pristine,altitude,replicate-2,graph+guidance:nosrc,judge-gpt,Good,8,29
+carddemo,pristine,altitude,replicate-2,graph+guidance:nosrc,judge-gpt,Mixed,21,29
+carddemo,pristine,altitude,replicate-2,graph+guidance:nosrc,judge-gpt,Poor,0,29
+carddemo,pristine,altitude,replicate-2,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,29
+carddemo,pristine,altitude,replicate-2,graph+guidance:src,judge-claude,Strong,0,30
+carddemo,pristine,altitude,replicate-2,graph+guidance:src,judge-claude,Good,15,30
+carddemo,pristine,altitude,replicate-2,graph+guidance:src,judge-claude,Mixed,15,30
+carddemo,pristine,altitude,replicate-2,graph+guidance:src,judge-claude,Poor,0,30
+carddemo,pristine,altitude,replicate-2,graph+guidance:src,judge-claude,Pending SME/Docs,0,30
+carddemo,pristine,altitude,replicate-2,graph+guidance:src,judge-gpt,Strong,0,27
+carddemo,pristine,altitude,replicate-2,graph+guidance:src,judge-gpt,Good,12,27
+carddemo,pristine,altitude,replicate-2,graph+guidance:src,judge-gpt,Mixed,15,27
+carddemo,pristine,altitude,replicate-2,graph+guidance:src,judge-gpt,Poor,0,27
+carddemo,pristine,altitude,replicate-2,graph+guidance:src,judge-gpt,Pending SME/Docs,0,27
+carddemo,pristine,order1,smaller-sut,notools:src,judge-claude,Strong,0,29
+carddemo,pristine,order1,smaller-sut,notools:src,judge-claude,Good,6,29
+carddemo,pristine,order1,smaller-sut,notools:src,judge-claude,Mixed,20,29
+carddemo,pristine,order1,smaller-sut,notools:src,judge-claude,Poor,3,29
+carddemo,pristine,order1,smaller-sut,notools:src,judge-claude,Pending SME/Docs,0,29
+carddemo,pristine,order1,smaller-sut,notools:src,judge-gpt,Strong,0,27
+carddemo,pristine,order1,smaller-sut,notools:src,judge-gpt,Good,7,27
+carddemo,pristine,order1,smaller-sut,notools:src,judge-gpt,Mixed,15,27
+carddemo,pristine,order1,smaller-sut,notools:src,judge-gpt,Poor,5,27
+carddemo,pristine,order1,smaller-sut,notools:src,judge-gpt,Pending SME/Docs,0,27
+carddemo,pristine,order1,smaller-sut,graph:src,judge-claude,Strong,1,29
+carddemo,pristine,order1,smaller-sut,graph:src,judge-claude,Good,7,29
+carddemo,pristine,order1,smaller-sut,graph:src,judge-claude,Mixed,21,29
+carddemo,pristine,order1,smaller-sut,graph:src,judge-claude,Poor,0,29
+carddemo,pristine,order1,smaller-sut,graph:src,judge-claude,Pending SME/Docs,0,29
+carddemo,pristine,order1,smaller-sut,graph:src,judge-gpt,Strong,1,30
+carddemo,pristine,order1,smaller-sut,graph:src,judge-gpt,Good,7,30
+carddemo,pristine,order1,smaller-sut,graph:src,judge-gpt,Mixed,22,30
+carddemo,pristine,order1,smaller-sut,graph:src,judge-gpt,Poor,0,30
+carddemo,pristine,order1,smaller-sut,graph:src,judge-gpt,Pending SME/Docs,0,30
+carddemo,pristine,altitude,smoke,graph:src,judge-claude,Strong,0,1
+carddemo,pristine,altitude,smoke,graph:src,judge-claude,Good,1,1
+carddemo,pristine,altitude,smoke,graph:src,judge-claude,Mixed,0,1
+carddemo,pristine,altitude,smoke,graph:src,judge-claude,Poor,0,1
+carddemo,pristine,altitude,smoke,graph:src,judge-claude,Pending SME/Docs,0,1
+carddemo,pristine,altitude,smoke,graph:src,judge-gpt,Strong,0,1
+carddemo,pristine,altitude,smoke,graph:src,judge-gpt,Good,1,1
+carddemo,pristine,altitude,smoke,graph:src,judge-gpt,Mixed,0,1
+carddemo,pristine,altitude,smoke,graph:src,judge-gpt,Poor,0,1
+carddemo,pristine,altitude,smoke,graph:src,judge-gpt,Pending SME/Docs,0,1
+carddemo,pristine,altitude,smoke,graph+guidance:nosrc,judge-claude,Strong,0,1
+carddemo,pristine,altitude,smoke,graph+guidance:nosrc,judge-claude,Good,0,1
+carddemo,pristine,altitude,smoke,graph+guidance:nosrc,judge-claude,Mixed,1,1
+carddemo,pristine,altitude,smoke,graph+guidance:nosrc,judge-claude,Poor,0,1
+carddemo,pristine,altitude,smoke,graph+guidance:nosrc,judge-claude,Pending SME/Docs,0,1
+carddemo,pristine,altitude,smoke,graph+guidance:nosrc,judge-gpt,Strong,0,0
+carddemo,pristine,altitude,smoke,graph+guidance:nosrc,judge-gpt,Good,0,0
+carddemo,pristine,altitude,smoke,graph+guidance:nosrc,judge-gpt,Mixed,0,0
+carddemo,pristine,altitude,smoke,graph+guidance:nosrc,judge-gpt,Poor,0,0
+carddemo,pristine,altitude,smoke,graph+guidance:nosrc,judge-gpt,Pending SME/Docs,0,0

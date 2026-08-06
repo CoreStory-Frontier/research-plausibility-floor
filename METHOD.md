@@ -91,6 +91,8 @@ Both are public COBOL codebases, both mainframe, pinned to a specific revision w
 | composition | COBOL 44 files / 30,175 lines; copybooks 62 / 10,651; BMS maps 21 / 5,756; JCL 55 / 3,388; plus CICS definitions, IMS DBD/PSB, procs, control cards and scheduler definitions | 35 files, COBOL and its supporting listings, distributed as `.txt`; the remaining 8 files are release readmes, manifests and provenance |
 | licence posture | Apache-2.0 | US Government work, generally not subject to US copyright |
 
+Each corpus also exists in a **renamed** condition — a mechanical, shape-preserving substitution of its repository-specific identifiers, described in the next section. The renamed trees are byte-for-byte equivalent in file count, line count and per-file line counts; only names differ.
+
 Comparable in volume: 53k against 59k source lines.
 Not comparable in file granularity: the government distribution packs whole programs into single large files, so 35 files against 223.
 A file-count-sensitive claim would not transfer between them; nothing in `PAPER.md` is file-count-sensitive.
@@ -102,50 +104,120 @@ We infer from that difference in public presence that one is far more likely tha
 We did not test training-set membership and have no way to.
 The measurement is a difference in blind score; the visibility difference is the explanation, and it is an inference.
 
+## The rename intervention
+
+Each corpus was copied into a new single-commit repository and every **repository-specific identifier** replaced with a novel token of the same shape.
+189 identifiers on CardDemo, 56 on the CMS IPF Pricer.
+"Same shape" means same character length, same hyphen and underscore positions, same digit slots, same case pattern — so a renamed program name occupies the same columns in a fixed-format COBOL line as the one it replaced.
+
+### What was renamed
+
+Program names, copybook names, job names, map and mapset names, dataset and file names, and the directory names that contain them.
+These are the tokens that identify *this repository* rather than *this kind of system*.
+
+### What was deliberately preserved, and why
+
+COBOL and mainframe vocabulary — reserved words, division and section names, CICS and VSAM and DB2 terminology.
+Domain vocabulary — in the CMS corpus, terms like IPF, CBSA and the comorbidity vocabulary; in CardDemo, card-processing and transaction terminology.
+
+Several questions in each set are *about* that vocabulary.
+Renaming it would change what is being asked rather than which system is being asked about, and would confound the intervention with a change in question difficulty.
+
+The consequence is a bound on the claim, and it is stated in the paper: the intervention removes **repository-specific recall**, not **domain knowledge**.
+A model that knows how Medicare inpatient-psychiatric payment works in general, or how mainframe card-processing applications are conventionally laid out, retains that knowledge on the renamed corpora.
+
+### The questions were renamed with the same substitution map
+
+The same map was applied to the question sets, so the questions ask the same things about the same code under different names.
+Verified: identical question ids, identical `category` and `difficulty` labels per id, and — because the substitution is length-preserving — **no question changed length**.
+23 of 30 CardDemo questions and 14 of 30 CMS IPF questions had at least one identifier substituted; the remainder name no identifier.
+
+### Structural equivalence, verified rather than assumed
+
+Everything in this table is recomputed by walking both trees, and is reproducible by anyone with the two corpora.
+
+| check | CardDemo | CMS IPF |
+|---|---|---|
+| non-binary text files, pristine → renamed | 304 → 304 | 43 → 43 |
+| total text lines, pristine → renamed | 59,158 → 59,158 | 59,139 → 59,139 |
+| multiset of per-file line counts identical | yes | yes |
+| file paths changed | 259 of 304 | 34 of 43 |
+| ingest snapshot file count | 313 → 313 | 42 → 42 |
+| sampled original identifiers surviving in the renamed tree | 0 (5 identifiers sampled, present in 4–175 files each pristine) | — |
+| COBOL/mainframe vocabulary file counts unchanged | PERFORM 50→50, WORKING-STORAGE 44→44, CICS 52→52, VSAM 48→48 | — |
+| domain vocabulary file counts unchanged | — | CBSA 33→33, COMORBID 34→34, MEDICARE 3→3 |
+
+Two caveats on that table.
+The CardDemo directory *set* is not identical, because some directory names contain identifiers and were renamed with everything else; the count of directories is unchanged at 44.
+In the CMS tree the token `IPF` appears in 39 renamed files against 36 pristine, because three generated tokens happen to contain that substring — an artifact of random token generation, not a change in domain vocabulary.
+
+The harness additionally reported that ingesting each renamed corpus produced the same extraction-stage call counts as its pristine twin.
+**We could not verify that from disk** — no ingest log for either renamed corpus is present — so it is not relied on anywhere in the paper. The file, line and per-file checks above are.
+
+### One substitution, one seed
+
+The rename was generated once per corpus.
+There is no second rename with a different random seed, so "renaming removes recall" cannot be separated from "this particular set of tokens happened to be harder". This is named as a threat in the paper.
+
+## Predictions registered before collection
+
+The three arms added after the first analysis were run against predictions written into their run configurations before any answer was collected.
+
+- **Identification arm.** If the corpus premium is a property of the corpus, the obscure corpus should score the same on both question genres while the familiar one does not.
+- **Rename arms.** If the premium is recall of a widely published codebase, the blind score on the renamed familiar corpus should fall toward the obscure corpus's. If it holds near its pristine value, the premium is not recall of identifiers.
+- **Both arms.** Accuracy should not move, because accuracy was already invariant across corpora before the intervention.
+
+All three arms were committed to the paper whichever way they came out.
+All three predictions held.
+
 ## Question sets
 
-| | CardDemo order-1 | CardDemo altitude | CMS IPF order-1 |
-|---|---|---|---|
-| questions | 30 | 30 | 30 |
-| difficulty | 10 easy / 10 medium / 10 hard | 10 easy / 10 medium / 10 hard | 10 easy / 10 medium / 10 hard |
-| factual_accuracy | 14 | 0 | 12 |
-| coverage_completeness | 7 | 8 | 6 |
-| traceability | 5 | 12 | 8 |
-| internal_consistency | 2 | 7 | 4 |
-| audience_appropriateness | 2 | 3 | 0 |
-| authored | before this study, reused | for this study | for this study, against the verified source |
+| | CD order-1 | CD altitude | IPF order-1 | IPF altitude | CD renamed | IPF renamed |
+|---|---|---|---|---|---|---|
+| questions | 30 | 30 | 30 | 30 | 30 | 30 |
+| easy / medium / hard | 10/10/10 | 10/10/10 | 10/10/10 | 10/10/10 | 10/10/10 | 10/10/10 |
+| factual_accuracy | 14 | 0 | 12 | 0 | 14 | 12 |
+| coverage_completeness | 7 | 8 | 6 | 10 | 7 | 6 |
+| traceability | 5 | 12 | 8 | 11 | 5 | 8 |
+| internal_consistency | 2 | 7 | 4 | 6 | 2 | 4 |
+| audience_appropriateness | 2 | 3 | 0 | 3 | 2 | 0 |
+| authored | before this study, reused | for this study | for this study | for this study | rename map applied to CD order-1 | rename map applied to IPF order-1 |
 
 "order-1" questions ask about things named literally in the source.
 "altitude" questions ask about derived business concepts that have no literal form in the code.
 
-Three things about this table are threats rather than controls.
+The two renamed sets are their pristine counterparts with the substitution map applied: identical ids, identical category and difficulty per id, identical length.
+The two altitude sets contain **no factual-recall questions at all** and are close to each other in mix, which is what makes them usable as a second genre on both corpora.
 
-The two order-1 sets have **different category mixes** (14 versus 12 factual-recall; 5 versus 8 traceability-category). The paper's stratified analysis conditions on category for exactly this reason.
+Two things about this table remain threats rather than controls.
 
-The two order-1 sets were **authored in separate events**. Same author, same house style, but the CardDemo set pre-dates this study and was reused; the CMS set was written for it. That is not a fixed instrument across corpora.
-
-The altitude set contains **no factual-recall questions at all**, which is why it is a different instrument and not a second sample of the same one.
+The two pristine order-1 sets have **different category mixes** (14 versus 12 factual-recall; 5 versus 8 traceability-category) and were **authored in separate events** — the CardDemo set pre-dates this study and was reused; the CMS set was written for it.
+Both threats bore directly on the first analysis, which compared those two sets against each other.
+They bear much less on the crossed design, where the corpus effect is identified by a *within-corpus* swing between genres and by a *within-corpus* rename, neither of which compares the two order-1 sets to one another.
 
 Category and difficulty labels come from the question sets' own metadata. No question text was read into the analysis or written into this repository.
 
 ## Runs
 
-Three headline runs. Every scored run in the harness is enumerated in `data/run_inventory.csv` with an inclusion flag and a reason, so nothing is silently dropped.
+Six headline runs: three eight-cell grid runs, one identification arm and two rename arms. Every scored run in the harness is enumerated in `data/run_inventory.csv` with an inclusion flag and a reason, so nothing is silently dropped.
 
-| run id | corpus | question set | cells | scored answers | in headline |
-|---|---|---|---|---|---|
-| `carddemo-order1` | CardDemo | order-1 | 8 | 240 | yes |
-| `carddemo-altitude` | CardDemo | altitude | 8 | 240 | yes |
-| `cmsipf-order1` | CMS IPF | order-1 | 8 | 240 | yes |
-| `replicate-1` | CardDemo | altitude | 4 | 120 | no — test-retest only |
-| `replicate-2` | CardDemo | altitude | 4 | 120 | no — test-retest only |
-| `carddemo-order1-rep` | CardDemo | order-1 | 4 | 120 | no — no control cell |
-| `guidance-variant` | CardDemo | order-1 | 2 | 60 | no — no control cell |
-| `smaller-sut` | CardDemo | order-1 | 2 | 60 | no — different answering model, no control cell |
-| `legacy-mixed` | CardDemo | third set | 6 | 12 | no — n=2 per cell |
-| `smoke` | CardDemo | altitude | 2 | 2 | no — shakedown run, n=1 per cell |
-| six `closure-task*` runs | CardDemo | closure | 1–2 | 0 | no — collected, graded by a deterministic key, never judged |
-| `cmsipf-altitude` | CMS IPF | altitude | — | 0 | **never run** — this is the cell that would have crossed corpus with question genre |
+| run id | corpus | condition | question set | cells | scored answers | in headline |
+|---|---|---|---|---|---|---|
+| `carddemo-order1` | CardDemo | pristine | order-1 | 8 | 240 | yes — grid |
+| `carddemo-altitude` | CardDemo | pristine | altitude | 8 | 240 | yes — grid |
+| `cmsipf-order1` | CMS IPF | pristine | order-1 | 8 | 240 | yes — grid |
+| `cmsipf-altitude` | CMS IPF | pristine | altitude | 2 | 60 | yes — identification arm |
+| `carddemo-order1-renamed` | CardDemo | renamed | order-1 | 2 | 60 | yes — rename arm |
+| `cmsipf-order1-renamed` | CMS IPF | renamed | order-1 | 2 | 60 | yes — rename arm |
+| `replicate-1` | CardDemo | pristine | altitude | 4 | 120 | no — test-retest only |
+| `replicate-2` | CardDemo | pristine | altitude | 4 | 120 | no — test-retest only |
+| `carddemo-order1-rep` | CardDemo | pristine | order-1 | 4 | 120 | no — no control cell |
+| `guidance-variant` | CardDemo | pristine | order-1 | 2 | 60 | no — no control cell |
+| `smaller-sut` | CardDemo | pristine | order-1 | 2 | 60 | no — different answering model, no control cell |
+| `legacy-mixed` | CardDemo | pristine | third set | 6 | 12 | no — n=2 per cell |
+| `smoke` | CardDemo | pristine | altitude | 2 | 2 | no — shakedown run, n=1 per cell |
+| six `closure-task*` runs | CardDemo | pristine | closure | 1–2 | 0 | no — collected, graded by a deterministic key, never judged |
+| `cmsipf-altitude-aborted` | CMS IPF | pristine | altitude | — | 0 | no — aborted launch, superseded by the identification arm above |
 
 The smoke run (n=1 per cell) and the legacy mixed-set run (n=2 per cell) are excluded from every headline number.
 The closure runs collected answers but were graded against a deterministic must-touch key rather than the rubric, so they have no rubric scores to include.
@@ -154,14 +226,17 @@ The closure runs collected answers but were graded against a deterministic must-
 
 Two distinct failure modes, both handled as missing data and never as zero.
 
-**`judged: false`** on a score file means the scoring stage failed for that answer entirely. One such file exists across all 1,214, in a non-headline run.
+**`judged: false`** on a score file means the scoring stage failed for that answer entirely. One such file exists across all 1,394, in a non-headline run.
 
 **A non-null `error` on a judgement** means that judge's call failed — a truncated tool-use block, a schema violation, an upstream 500, a missing key. The judge produced no score. Scoring it zero would fabricate a data point and would fabricate it in the direction of the paper's argument, so it is excluded.
 
-Across all runs, 78 of the 2,426 recorded judgements are excluded, plus the one score file that produced no judgements at all (2,428 were expected).
-Across the three headline runs, 35 of 1,440 are excluded — **4 from the Claude-family judge and 31 from the GPT-family judge** — and no headline score file is unjudged.
+Across all runs, 88 of the 2,786 recorded judgements are excluded, plus the one score file that produced no judgements at all (2,788 were expected).
+Across the six headline runs, 45 of 1,800 are excluded — **5 from the Claude-family judge and 40 from the GPT-family judge** — and no headline score file is unjudged.
 
-That 8:1 skew is a real limitation, and it is not uniform across cells: the worst-affected cell lost 7 of 30 GPT-family judgements.
+That 8:1 skew is a real limitation, and it is not uniform across cells or across runs.
+Per-run headline exclusions: 0 of 480 (`carddemo-order1`), 26 of 480 (`carddemo-altitude`), 9 of 480 (`cmsipf-order1`), 2 of 120 (`cmsipf-altitude`), 1 of 120 (`carddemo-order1-renamed`), 7 of 120 (`cmsipf-order1-renamed`).
+The two worst-affected individual cells are `graph:nosrc` in `carddemo-altitude`, which lost 7 of 30 GPT-family judgements, and the blind control in `cmsipf-order1-renamed`, which lost 5 of 30 and retains n=55 of 60 against 59–60 in every other headline blind cell; its source-available cell lost 2.
+Because the GPT-family judge scores blind answers about 6 accuracy points higher, losing its judgements pushes an affected blind cell *down*, which is the direction that flatters the rename result — so that cell is the one to check under all three mean constructions. They span 0.21 points on it.
 `data/exclusions.csv` gives the count per cell per judge.
 In every headline cell, all 30 questions retain at least one valid judgement, so no question drops out of a question-balanced mean.
 
@@ -194,9 +269,9 @@ This is the single cheapest gap to close in any follow-up.
 
 Held fixed within a run: corpus revision and snapshot tree hash, question set, answering model, reasoning effort, time ceiling, turn cap, judge pair, judge prompt, grounding model, rubric, session isolation.
 
-Varied deliberately: retrieval surface, source availability.
+Varied deliberately: retrieval surface, source availability, question genre (identification arm), and identifier condition (rename arms).
 
-Not held fixed across runs: question set (three sets), corpus (two), and therefore the floor.
+Not held fixed across runs: question set (six sets, of which two are renamed variants of two others), corpus (two, each in two conditions), and therefore the floor.
 
 Not controlled at all: question authorship (one author), judge count (two, one call each), answering-model family (one), answering-model tier in the headline (one), language (COBOL only), domain (mainframe only), session warmth (cold only), task type (comprehension only, no code change).
 
@@ -208,7 +283,8 @@ Set `HARNESS` to the harness checkout; it defaults to a sibling directory.
 It reads no answer text, no judge prose, no corpus source and no question text.
 Cell and judge names are mapped to the neutral labels in this document on the way out; the harness-internal names never reach an output file.
 
-As an end-to-end check, the script reproduces all 24 headline cell totals as published by the harness's own reporting, to within 0.06 points on every cell.
+As an end-to-end check, the script reproduces all 24 cell totals of the three eight-cell grid runs as published by the harness's own reporting, to within 0.06 points on every cell.
+The three later arms post-date that reporting and have no published counterpart to check against; they are derived by the same code path.
 That validates the loader, the exclusion rules and the question-balanced mean against an independent implementation of the same statistic.
 
 ## Files in `data/`
@@ -226,5 +302,7 @@ That validates the loader, the exclusion rules and the question-balanced mean ag
 | `floor_adjusted_by_judge.csv` | run × cell × judge | the same, per judge, since the floor differs by judge |
 | `judge_agreement.csv` | run × cell × dimension | per-question signed and absolute inter-judge difference |
 | `test_retest.csv` | cell × dimension × construction | the noise floor, both constructions |
+| `identification.csv` | corpus × question genre | the blind control crossed on corpus and genre, with swings and the interaction |
+| `rename_effect.csv` | cell × corpus × condition | the rename arms, with per-corpus effects, the differential, the residual corpus gap and the difficulty-controlled contrast |
 | `control_by_question_stratum.csv` | run × stratum | the control conditioned on question category and difficulty |
 | `question_set_composition.csv` | run × axis × label | question-set composition, for comparability |

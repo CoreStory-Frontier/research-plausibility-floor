@@ -1,0 +1,25 @@
+cell,corpus,condition,run_id,n_questions,n_judgements,total_question_balanced,total_pooled,accuracy_question_balanced
+notools:nosrc,carddemo,pristine,carddemo-order1,30,60,32.883,32.883,17.833
+notools:nosrc,carddemo,renamed,carddemo-order1-renamed,30,59,25.217,25.153,17.417
+notools:nosrc,cms-ipf,pristine,cmsipf-order1,30,59,23.767,23.627,17.367
+notools:nosrc,cms-ipf,renamed,cmsipf-order1-renamed,30,55,22.833,22.945,16.05
+notools:nosrc,carddemo,RENAME EFFECT renamed-pristine,,,,-7.667,-7.731,-0.417
+notools:nosrc,cms-ipf,RENAME EFFECT renamed-pristine,,,,-0.933,-0.682,-1.317
+notools:nosrc,DIFFERENTIAL,carddemo effect minus cms-ipf effect,,,,-6.733,-7.049,0.9
+notools:nosrc,CORPUS GAP,"carddemo minus cms-ipf, pristine",,,,9.117,9.256,0.467
+notools:nosrc,CORPUS GAP,"carddemo minus cms-ipf, renamed",,,,2.383,2.207,1.367
+notools:src,carddemo,pristine,carddemo-order1,30,60,73.467,73.467,20.333
+notools:src,carddemo,renamed,carddemo-order1-renamed,30,60,72.533,72.533,19.733
+notools:src,cms-ipf,pristine,cmsipf-order1,30,60,77.25,77.25,22.6
+notools:src,cms-ipf,renamed,cmsipf-order1-renamed,30,58,77.567,77.345,22.25
+notools:src,carddemo,RENAME EFFECT renamed-pristine,,,,-0.933,-0.933,-0.6
+notools:src,cms-ipf,RENAME EFFECT renamed-pristine,,,,0.317,0.095,-0.35
+notools:src,DIFFERENTIAL,carddemo effect minus cms-ipf effect,,,,-1.25,-1.028,-0.25
+notools:src,CORPUS GAP,"carddemo minus cms-ipf, pristine",,,,-3.783,-3.783,-2.267
+notools:src,CORPUS GAP,"carddemo minus cms-ipf, renamed",,,,-5.033,-4.811,-2.517
+BLIND MINUS SIGHTED,carddemo,pristine,,,,-40.583,-40.583,-2.5
+BLIND MINUS SIGHTED,carddemo,renamed,,,,-47.317,-47.381,-2.317
+BLIND MINUS SIGHTED,cms-ipf,pristine,,,,-53.483,-53.623,-5.233
+BLIND MINUS SIGHTED,cms-ipf,renamed,,,,-54.733,-54.399,-6.2
+BLIND MINUS SIGHTED,CORPUS DIFFERENCE,pristine,,,,12.9,13.04,2.733
+BLIND MINUS SIGHTED,CORPUS DIFFERENCE,renamed,,,,7.417,7.019,3.883

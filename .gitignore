@@ -11,3 +11,4 @@ scores/
 runs/
 .venv/
 __pycache__/
+.idea/

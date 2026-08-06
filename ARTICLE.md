@@ -3,6 +3,7 @@
 **An agent with no access to the code scores 22.6 to 32.9 out of 100 on our rubric.**
 Not partial credit for effort — the same rubric, unchanged, that we use to compare real retrieval systems.
 It made zero tool calls from an empty directory and we can prove it was blind.
+We then mechanically renamed every identifier in both codebases, so there was nothing left to remember, and the score barely moved.
 
 Three consequences, if you publish eval numbers of your own.
 
@@ -19,24 +20,28 @@ The rest of this is how we found it, what we can prove, and what we cannot.
 We added a cell to our grid whose only job was to fail: an agent with no retrieval tooling, an empty working directory outside any repository, its file and shell tools denied at the process boundary, and no web access.
 Then we asked it thirty detailed questions about a specific COBOL codebase it could not see.
 
-It scored 32.9. On two other question sets, 22.6 and 23.8.
-Across all ninety of those answers it made zero tool calls and tripped no policy check.
+It scored 32.9. Across six runs — two codebases, two question genres, and a renamed version of each codebase — it scored between 22.6 and 32.9.
+Across all one hundred and eighty of those answers it made zero tool calls and tripped no policy check.
 
 ## The interesting part is not that it happened, it is why
 
 The obvious explanation is that the model had memorised the codebase.
-We tested that, and it is not the main story.
+We tested that directly, and it is not the main story.
 
 Our rubric scores four dimensions.
-Three of them collapsed the way you would hope: completeness fell to 5–20% of maximum, traceability to 4–14%, usefulness to 20–34%.
-Accuracy held **53–59%**.
+Three of them collapsed the way you would hope: completeness fell to 5–20% of maximum, traceability to 3–14%, usefulness to 20–34%.
+Accuracy held **52–59%**.
 
-And accuracy held the *same* 53–59% whichever codebase we asked about.
-Within the questions that ask what the code literally says, blind accuracy was 18.36 on the famous codebase and 17.58 on the obscure one — a 0.78-point difference against a measured test-retest noise floor of 1.93.
-The instrument cannot tell those apart.
+And accuracy held that same 52–59% in every condition we tried.
+Not just across two codebases — across both, and across a version of each with every program, copybook, job, map and dataset name mechanically replaced by a token no pretraining corpus has ever seen.
+Across those four cells accuracy spans 1.78 points against a measured test-retest noise floor of 1.93.
+The instrument cannot tell them apart.
 
-A memorised repository would move a recall-driven score.
-This one does not move at all.
+That is the part that matters.
+We took away everything there was to remember, and the accuracy score did not notice.
+The renaming did remove a lot — nearly eight points of total score on the famous codebase, all of it out of completeness, traceability and usefulness.
+Accuracy moved by four tenths of a point.
+
 So this is not the model remembering.
 It is our scoring failing to notice that nothing was there.
 
@@ -67,8 +72,9 @@ The rubric cannot tell them apart on accuracy, and it rewards the invention on t
 We score every answer with two judges from different model families.
 Where the agent had the source or a retrieval tool, they agree on accuracy to within 1.2–2.5 points out of 30.
 On the blind answers they diverge by 6.5–9.4.
+That held in all six of our runs, with the same sign every time: the GPT-family judge above on blind answers, below on sighted ones.
 
-Both still award the floor — one family gives blind answers 12.3–15.1 of 30, the other 20.2–21.5 — so this is not one model's quirk.
+Both still award the floor — one family gives blind answers 12.4–15.1 of 30, the other 18.8–21.5 — so this is not one model's quirk.
 But the size of the floor is not a stable measurement.
 When there is evidence, judges converge.
 When there is none, the score is under-determined and each family resolves it differently.
@@ -97,42 +103,55 @@ That is the general lesson we would take from this, and it is a lesson about den
 A score is uninterpretable without knowing what a score of nothing looks like — and, one level down, the specific defect we found is also a denominator problem, an accuracy rate computed over two or three claims instead of a dozen.
 Both times, the number looked fine and the thing underneath it was missing.
 
-## What we cannot prove
+## The one thing we could not prove, and how we settled it
 
-We can prove the floor. We cannot prove why it is taller on one codebase than another.
+We could prove the floor from the start. We could not prove why it was taller on one codebase than another.
 
 The blind agent scored 9.1 points higher on AWS's public CardDemo sample — widely forked, reproduced in tutorials — than on a Medicare pricer distributed as a zip file with no repository and no tutorial ecosystem.
-That gap concentrates almost entirely in questions asking what the code literally says, where it reaches 14.2 points.
-Memorisation is the explanation we find most plausible.
+Memorisation was the explanation we found most plausible, and our design did not identify it.
+Worse, the same codebase scored 22.6 on a different question set, indistinguishable from the obscure one, so variation between our own question sets was as large as the gap between corpora.
 
-It is not established, and our design does not identify it.
-We never measured training-set membership and cannot.
-Worse, the same codebase scored 22.6 on a different question set — indistinguishable from the obscure one — so variation between our own question sets is larger than the gap between corpora.
-Conditioning on question category rescues the result, but that conditioning was chosen after seeing the data.
-The run that would have settled it exists in our harness as an empty directory.
+So we ran three more cells, and we wrote the predictions into the run configurations before collecting a single answer.
 
-So we are running three more cells, and we wrote down what we expect before starting them.
+**Prediction one.** If the premium is a property of the corpus, the obscure codebase should score the same on both question genres, while the familiar one does not.
 
-The first is the missing run: the obscure codebase at the question altitude that was only ever asked of the familiar one, which crosses corpus with question genre and makes the corpus effect identifiable rather than inferred.
+It does. The obscure codebase scores 23.77 and 23.65 on the two genres — a swing of **0.12 points**, a thirtieth of our noise floor. The familiar one swings **10.33**. The interaction is 10.22 points, 2.6× the floor.
+The apparent question-set confound was not a property of our instrument. It was the familiar codebase being asked a kind of question that memory can answer.
 
-The other two are a direct test of memorisation.
-We took each codebase and mechanically renamed every program, copybook, job, map and dataset name to a novel token of the same shape — same length, same hyphen positions, same digit slots — and applied the same substitutions to the questions.
-Structure, line counts, difficulty and question premises are unchanged; only the names differ, and the names are now ones no pretraining corpus has seen.
-Mainframe and COBOL vocabulary is deliberately untouched, because several questions are about it: renaming that would change what is being asked rather than which system is being asked about.
-Domain knowledge therefore remains available to the model, and remains a confound we have named rather than removed.
+**Prediction two.** If the premium is recall of a published codebase, then renaming every identifier should collapse it.
 
-**The prediction, recorded before the runs.**
-If the 9.1-point premium is recall of a widely published codebase, the blind score on the renamed familiar corpus should fall toward the obscure corpus's 23.8.
-If it holds near 32.9, the premium is not recall of identifiers and we are wrong about the mechanism.
-Either way the accuracy dimension should not move, because it was already invariant across corpora — that is the floor, and the floor is not what memorisation explains.
+We took each codebase and mechanically replaced every program, copybook, job, map and dataset name with a novel token of the same shape — same length, same hyphen positions, same digit slots — and applied the same substitutions to the questions.
+Same files, same line counts to the line, same per-file line counts, same question ids at the same difficulty. Only the names differ, and no pretraining corpus has seen them.
 
-All three will land in the paper whichever way they come out.
+The blind score on the renamed familiar codebase fell from 32.88 to **25.22**, a drop of 7.67 — **84% of the premium, gone**.
+The obscure codebase, renamed the same way, moved 0.93, which is noise.
+The gap between the two codebases fell from 9.12 points to **2.38**, which is *inside* our noise floor. After renaming, we cannot tell the two apart.
+
+And the questions still worked: with the source on disk, the renamed corpora scored within a point of their originals. Nothing was broken. Only the ability to answer without the code went away.
+
+**Prediction three, the one that mattered.** Accuracy should not move, because accuracy was already invariant across corpora, and the floor is not what memorisation explains.
+
+Accuracy moved by 0.42 points on the renamed familiar codebase. Across all four codebase-by-condition cells it spans 1.78 against a 1.93 noise floor.
+The seven-and-a-half points that renaming removed came out of completeness, traceability and usefulness — the dimensions that require saying something specific and true.
+Accuracy, the dimension that produces the floor, did not notice.
+
+All three predictions held. All three arms were going into the paper whichever way they came out.
+
+**What this still does not show.** We renamed identifiers, not knowledge. Mainframe and COBOL vocabulary, and the domain vocabulary — Medicare payment terms, card-processing terms — were deliberately left alone, because several questions are *about* them and renaming them would change what is being asked rather than which system is being asked about.
+So a model that understands how inpatient-psychiatric payment works in general, or how mainframe card applications are conventionally laid out, can still score on the renamed corpora.
+What we have shown is that the *corpus premium* is recall of specific repository identifiers.
+What we have not shown is that no general domain knowledge feeds the floor — and one of our own robustness checks, which uses the source-available cell as a difficulty control, leaves a residual that does not go away.
+We have also generated exactly one rename per corpus, so we cannot separate "renaming removes recall" from "these particular tokens were harder." A second seed is cheap and we have not run it.
+
+We still never measured training-set membership, and we still cannot.
 
 ## What we would ask of anyone publishing eval numbers
 
 **Run the degenerate control.** It costs one cell. Without it, a reported 73 might be forty points of comprehension or fifty-three, and no reader can tell which.
 
-**Report the floor per run, not once.** Ours moved 10.3 points between two question sets on the same codebase. A floor measured once and reused is a floor measured wrong.
+**Report the floor per run, not once.** Ours moved 10.3 points between two question sets on the same codebase, and 9.1 points between two codebases on the same questions. A floor measured once and reused is a floor measured wrong.
+
+**If your corpus might be in pretraining, rename it and re-run.** Mechanically substitute every repository-specific identifier for a same-shape token, apply the same map to your questions, and compare. It cost us two runs and it turned our best guess into a measurement. It is the cheapest identification we know of.
 
 **Use two judge families for any low-evidence condition, and publish the spread.** The divergence tells you the score is under-determined. The mean destroys that.
 
@@ -145,6 +164,7 @@ All three will land in the paper whichever way they come out.
 We build code-intelligence tooling and we sell on evidence, which means the quality of our measurement is the quality of our claims.
 An instrument with a 23-to-33-point floor was overstating every result we had, including the flattering ones.
 We would rather find that ourselves than have a customer find it.
+And the follow-up arms could have gone the other way — we said in writing what would count as being wrong, before we ran them.
 
 The full paper, every threat to validity we could name, and the aggregate data behind every table are in [PAPER.md](PAPER.md), with the derivation and exclusion rules in [METHOD.md](METHOD.md) and the tables in [`data/`](data/).
 We withhold the question sets, and only those: publishing them would put them in the next pretraining corpus and destroy their value for measuring exactly this effect.

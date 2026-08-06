@@ -1,0 +1,8 @@
+corpus,question_genre,run_id,n_questions,n_judgements,blind_total_question_balanced,blind_total_pooled,blind_accuracy_question_balanced
+carddemo,order1,carddemo-order1,30,60,32.883,32.883,17.833
+carddemo,altitude,carddemo-altitude,30,57,22.55,22.649,15.917
+cms-ipf,order1,cmsipf-order1,30,59,23.767,23.627,17.367
+cms-ipf,altitude,cmsipf-altitude,30,59,23.65,23.644,15.683
+carddemo,SWING order1-altitude,,,,10.333,10.234,1.917
+cms-ipf,SWING order1-altitude,,,,0.117,-0.017,1.683
+INTERACTION,carddemo swing minus cms-ipf swing,,,,10.217,10.251,0.233
