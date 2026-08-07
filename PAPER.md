@@ -320,6 +320,10 @@ The floor's own run-to-run stability is therefore unmeasured, and the six report
 
 ## Threats to validity
 
+**The instrument is our own.**
+The rubric, its dimension weights, the grounding pipeline and the judge prompt were built in-house and were in production use for internal reporting before this study.
+This is a first-party defect report, not an audit of someone else's benchmark — which removes any question of adversarial framing, and means every number the instrument previously produced for us carries the floor described here.
+
 **The judges are LLMs grading LLM output, and they are the instrument under criticism.**
 We use the same judges to establish the defect that we are criticising them for.
 That is unavoidable and it is circular in one direction only: a judge that awards 17.8/30 to a blind answer is either miscalibrated or the answer was good, and we independently verified the answer was produced with zero tool calls against an empty directory. The floor cannot be a property of the answers.

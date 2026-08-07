@@ -165,6 +165,10 @@ We still never measured training-set membership, and we still cannot.
 
 ## Why we are publishing against ourselves
 
+The instrument is ours.
+Not a vendor's, not a public benchmark we adopted, not a strawman assembled for this study — an evaluation methodology we built in-house, and whose numbers had been circulating in our own management meetings long before anyone located its zero.
+There is no one else to attribute the defect to, and we are not looking for anyone.
+
 We build code-intelligence tooling and we sell on evidence, which means the quality of our measurement is the quality of our claims.
 An instrument with a 23-to-33-point floor was overstating every result we had, including the flattering ones.
 We would rather find that ourselves than have a customer find it.
