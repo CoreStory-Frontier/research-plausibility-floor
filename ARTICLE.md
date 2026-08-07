@@ -84,6 +84,10 @@ The spread is the signal.
 
 ## The control was supposed to be a formality
 
+In every discussion we have had about these evals, someone eventually asked some version of "what would it take to score 100?"
+Nobody ever asked what would score 0.
+The first question feels like ambition and the second like pedantry, and they are not symmetric: chasing 100 assumes the scale is sound, while locating 0 is how you find out whether it is.
+
 We did not add the blind cell expecting to learn anything from it.
 It was there to bound the grid — the level below which a number could not be taken seriously — and we expected it to score in the single digits and to be mentioned once, in a footnote.
 

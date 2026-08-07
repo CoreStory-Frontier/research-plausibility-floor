@@ -348,7 +348,7 @@ There is no second rename with a different random seed, so we cannot separate "r
 
 ## What to do about it
 
-**Run the degenerate control.** It costs one cell. Without it, a reported 73 could be 40 points of comprehension or 53, and no reader can tell which.
+**Run the degenerate control.** It costs one cell. Without it, a reported 73 could be 40 points of comprehension or 53, and no reader can tell which. Every eval design discussion asks what would score 100; ours had never asked what would score 0, and only the second question locates the scale.
 
 **Report the floor per run, and per corpus.** The floor moved 10.3 points between two question sets on the same codebase, and 9.1 points between two codebases on the same kind of question. A floor measured once and reused is a floor measured wrong.
 
